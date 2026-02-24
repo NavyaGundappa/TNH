@@ -1,0 +1,434 @@
+@model Doctor
+
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    ViewBag.Title = Model.Name + " | TNH Hospital";
+}
+
+<div class="breadcrumb-area shadow dark bg-fixed text-center text-light"
+    style="background-image: url(../../images/header/doctor-detail-banner.jpg);">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12 col-md-12">
+                <h1>Doctor Profile</h1>
+                <ul class="breadcrumb">
+                    <li><a href="~/"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="~/doctors"><i class="fas fa-user-md"></i> Doctors</a></li>
+                    <li class="active">@Model.Name</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="doctor-detail-area default-padding">
+    <div class="container">
+        <div class="row">
+            <!-- Doctor Profile Card -->
+            <div class="col-lg-4 col-md-5">
+                <div class="doctor-profile-card">
+                    <div class="profile-image">
+                        <img src="@Model.Image" alt="@Model.Name" class="img-fluid">
+                    </div>
+                    <div class="profile-info">
+                        <h3>@Model.Name</h3>
+                        <div class="department">
+                            <span class="badge bg-primary">@Model.Department</span>
+                        </div>
+                        <p class="designation">@Model.Designation</p>
+                        <p class="qualification"><i class="fas fa-graduation-cap"></i> @Model.Qualification</p>
+
+                        <div class="profile-stats">
+                            <div class="stat-item">
+                                <i class="fas fa-briefcase"></i>
+                                <span>Experience</span>
+                                <strong>@Model.Experience</strong>
+                            </div>
+                            <div class="stat-item">
+                                <i class="fas fa-comments"></i>
+                                <span>Languages</span>
+                                <strong>@Model.Languages</strong>
+                            </div>
+                        </div>
+
+                        <div class="profile-actions mt-4">
+                            <a href="~/appointment?doctor=@Model.Name" class="btn btn-primary btn-block">
+                                <i class="fas fa-calendar-check"></i> Book Appointment
+                            </a>
+                            <a href="tel:+911234567890" class="btn btn-outline-primary btn-block">
+                                <i class="fas fa-phone"></i> Call Now
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Doctor Details -->
+            <div class="col-lg-8 col-md-7">
+                <div class="doctor-details-content">
+                    <!-- Biography -->
+                    <div class="section-box">
+                        <h3 class="section-title">About Doctor</h3>
+                        <p>@Model.Biography</p>
+                    </div>
+
+                    <!-- Education & Qualification -->
+                    <div class="section-box">
+                        <h3 class="section-title">Education & Qualification</h3>
+                        <p>@Model.Education</p>
+                        <ul class="list-group list-group-flush">
+                            @foreach (var qual in Model.Qualification.Split(','))
+                            {
+                                <li class="list-group-item">
+                                    <i class="fas fa-check text-success me-2"></i> @qual.Trim()
+                                </li>
+                            }
+                        </ul>
+                    </div>
+
+                    <!-- Specialization -->
+                    <div class="section-box">
+                        <h3 class="section-title">Specialization</h3>
+                        <div class="specialization-tags">
+                            @foreach (var spec in Model.Specialization.Split(','))
+                            {
+                                <span class="badge bg-info">@spec.Trim()</span>
+                            }
+                        </div>
+                    </div>
+
+                    <!-- Achievements -->
+                    @if (Model.Achievements != null && Model.Achievements.Any())
+                    {
+                        <div class="section-box">
+                            <h3 class="section-title">Achievements & Awards</h3>
+                            <ul class="achievements-list">
+                                @foreach (var achievement in Model.Achievements)
+                                {
+                                    <li>
+                                        <i class="fas fa-award text-warning"></i>
+                                        <span>@achievement</span>
+                                    </li>
+                                }
+                            </ul>
+                        </div>
+                    }
+
+                    <!-- Availability -->
+                    <div class="section-box">
+                        <h3 class="section-title">Availability</h3>
+                        <div class="availability-table">
+                            <table class="table table-bordered">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th>Day</th>
+                                        <th>Time</th>
+                                        <th>Location</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Monday - Friday</td>
+                                        <td>9:00 AM - 5:00 PM</td>
+                                        <td>TNH Hospital, Main Building</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Saturday</td>
+                                        <td>9:00 AM - 2:00 PM</td>
+                                        <td>TNH Hospital, Main Building</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Sunday</td>
+                                        <td>Emergency Only</td>
+                                        <td>TNH Hospital, Emergency Wing</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- CTA Buttons -->
+                    <div class="cta-buttons mt-4">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <a href="~/appointment?doctor=@Model.Name" class="btn btn-primary btn-lg w-100">
+                                    <i class="fas fa-calendar-check"></i> Book Consultation
+                                </a>
+                            </div>
+                            <div class="col-md-6">
+                                <a href="~/contact" class="btn btn-outline-primary btn-lg w-100">
+                                    <i class="fas fa-envelope"></i> Contact Clinic
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Related Doctors -->
+        <div class="related-doctors mt-5">
+            <h3 class="section-title text-center mb-4">Other Doctors in @Model.Department</h3>
+            <div class="row">
+                <!-- This would be populated dynamically -->
+                <div class="col-md-4">
+                    <div class="doctor-card">
+                        <img src="~/img/doctors/sample.jpg" alt="Doctor">
+                        <h5>Dr. Another Doctor</h5>
+                        <p class="qualification">MD, DM</p>
+                        <a href="~/doctors/another" class="btn btn-sm btn-primary">View Profile</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    /* Doctor Profile Card */
+    .doctor-profile-card {
+        background: white;
+        border-radius: 15px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        overflow: hidden;
+        position: sticky;
+        top: 100px;
+    }
+
+    .profile-image {
+        height: 350px;
+        overflow: hidden;
+    }
+
+    .profile-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.5s;
+    }
+
+    .doctor-profile-card:hover .profile-image img {
+        transform: scale(1.05);
+    }
+
+    .profile-info {
+        padding: 30px;
+    }
+
+    .profile-info h3 {
+        font-size: 24px;
+        font-weight: 700;
+        margin-bottom: 10px;
+        color: #333;
+    }
+
+    .profile-info .department {
+        margin-bottom: 15px;
+    }
+
+    .designation {
+        color: #666;
+        font-size: 16px;
+        margin-bottom: 15px;
+        font-weight: 600;
+    }
+
+    .qualification {
+        color: #007bff;
+        font-size: 14px;
+        margin-bottom: 20px;
+        padding-bottom: 20px;
+        border-bottom: 1px solid #eee;
+    }
+
+    .profile-stats {
+        padding: 20px 0;
+        border-bottom: 1px solid #eee;
+    }
+
+    .stat-item {
+        display: flex;
+        align-items: center;
+        margin-bottom: 15px;
+    }
+
+    .stat-item i {
+        width: 40px;
+        height: 40px;
+        background: #f8f9fa;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #007bff;
+        margin-right: 15px;
+    }
+
+    .stat-item span {
+        flex: 1;
+        color: #666;
+        font-size: 14px;
+    }
+
+    .stat-item strong {
+        color: #333;
+        font-weight: 600;
+    }
+
+    /* Doctor Details Content */
+    .doctor-details-content {
+        background: white;
+        border-radius: 15px;
+        padding: 40px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    }
+
+    .section-box {
+        margin-bottom: 40px;
+    }
+
+    .section-title {
+        font-size: 22px;
+        font-weight: 700;
+        color: #333;
+        margin-bottom: 20px;
+        padding-bottom: 10px;
+        border-bottom: 3px solid #007bff;
+        display: inline-block;
+    }
+
+    .specialization-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .specialization-tags .badge {
+        padding: 10px 15px;
+        font-size: 14px;
+        font-weight: 500;
+    }
+
+    .achievements-list {
+        list-style: none;
+        padding: 0;
+    }
+
+    .achievements-list li {
+        padding: 10px 0;
+        border-bottom: 1px solid #eee;
+        display: flex;
+        align-items: flex-start;
+    }
+
+    .achievements-list li i {
+        margin-right: 15px;
+        margin-top: 3px;
+    }
+
+    /* Availability Table */
+    .availability-table table {
+        border-radius: 10px;
+        overflow: hidden;
+    }
+
+    .availability-table th {
+        background: #f8f9fa;
+        font-weight: 600;
+        border: none;
+    }
+
+    .availability-table td {
+        vertical-align: middle;
+    }
+
+    /* Related Doctors */
+    .related-doctors {
+        padding: 40px 0;
+    }
+
+    .doctor-card {
+        background: white;
+        border-radius: 10px;
+        padding: 20px;
+        text-align: center;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+        transition: transform 0.3s;
+    }
+
+    .doctor-card:hover {
+        transform: translateY(-10px);
+    }
+
+    .doctor-card img {
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin-bottom: 20px;
+        border: 5px solid #f8f9fa;
+    }
+
+    .doctor-card h5 {
+        font-size: 18px;
+        font-weight: 600;
+        margin-bottom: 10px;
+    }
+
+    /* Responsive Design */
+    @@media (max-width: 991px) {
+        .doctor-profile-card {
+            position: static;
+            margin-bottom: 30px;
+        }
+
+        .profile-image {
+            height: 300px;
+        }
+
+        .doctor-details-content {
+            padding: 25px;
+        }
+    }
+
+    @@media (max-width: 767px) {
+        .profile-image {
+            height: 250px;
+        }
+
+        .specialization-tags .badge {
+            font-size: 12px;
+            padding: 8px 12px;
+        }
+
+        .cta-buttons .btn {
+            margin-bottom: 10px;
+        }
+    }
+</style>
+
+@section Scripts {
+    <script>
+        // Add smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add appointment booking with doctor name
+        document.querySelectorAll('.appointment-btn').forEach(btn => {
+            btn.addEventListener('click', function () {
+                const doctorName = '@Model.Name';
+                localStorage.setItem('selectedDoctor', doctorName);
+            });
+        });
+    </script>
+}

@@ -1,0 +1,387 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = TNH_Web
+build_property.RootNamespace = TNH_Web
+build_property.ProjectDir = D:\Projects\Tavarageri\TNHWeb-main\TNH_Web\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = D:\Projects\Tavarageri\TNHWeb-main\TNH_Web
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Aboutus/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWJvdXR1c1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Appointment/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQXBwb2ludG1lbnRcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Disclaimer/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGlzY2xhaW1lclxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Doctors/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRG9jdG9yc1xEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Doctors/index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRG9jdG9yc1xpbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Faq/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRmFxXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Fertility/FChallenge.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRmVydGlsaXR5XEZDaGFsbGVuZ2UuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Fertility/FET.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRmVydGlsaXR5XEZFVC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Fertility/Fwindow.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRmVydGlsaXR5XEZ3aW5kb3cuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Fertility/ICSI.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRmVydGlsaXR5XElDU0kuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Fertility/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRmVydGlsaXR5XEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Fertility/Infertility.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRmVydGlsaXR5XEluZmVydGlsaXR5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Fertility/IUI.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRmVydGlsaXR5XElVSS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Fertility/IVF.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRmVydGlsaXR5XElWRi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Fertility/Ovulation.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRmVydGlsaXR5XE92dWxhdGlvbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Fertility/Surrogacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRmVydGlsaXR5XFN1cnJvZ2FjeS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Fertility/Workup.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRmVydGlsaXR5XFdvcmt1cC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Gynae/Abortion.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR3luYWVcQWJvcnRpb24uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Gynae/Adenomyosis.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR3luYWVcQWRlbm9teW9zaXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Gynae/BartholinCyst.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR3luYWVcQmFydGhvbGluQ3lzdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Gynae/DC.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR3luYWVcREMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Gynae/Dysmenorrhea.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR3luYWVcRHlzbWVub3JyaGVhLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Gynae/Endometriosis.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR3luYWVcRW5kb21ldHJpb3Npcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Gynae/Gynecology.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR3luYWVcR3luZWNvbG9neS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Gynae/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR3luYWVcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Gynae/Menopause.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR3luYWVcTWVub3BhdXNlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Gynae/paediatricservices.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR3luYWVccGFlZGlhdHJpY3NlcnZpY2VzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Gynae/PCOS.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR3luYWVcUENPUy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Gynae/PregnancyCare.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR3luYWVcUHJlZ25hbmN5Q2FyZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Gynae/Prolapse.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR3luYWVcUHJvbGFwc2UuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Gynae/Smp.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR3luYWVcU21wLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Gynae/Ultrasound.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR3luYWVcVWx0cmFzb3VuZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Gynae/UrinaryIncontinence.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR3luYWVcVXJpbmFyeUluY29udGluZW5jZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Gynae/UrinaryInfection.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR3luYWVcVXJpbmFyeUluZmVjdGlvbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Laparoscopy/AdnexalMass.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGFwYXJvc2NvcHlcQWRuZXhhbE1hc3MuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Laparoscopy/BartholinCyst.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGFwYXJvc2NvcHlcQmFydGhvbGluQ3lzdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Laparoscopy/CompLaparoscopy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGFwYXJvc2NvcHlcQ29tcExhcGFyb3Njb3B5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Laparoscopy/DCyst.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGFwYXJvc2NvcHlcREN5c3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Laparoscopy/DLaparoscopy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGFwYXJvc2NvcHlcRExhcGFyb3Njb3B5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Laparoscopy/Ectopic.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGFwYXJvc2NvcHlcRWN0b3BpYy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Laparoscopy/Endometriosis.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGFwYXJvc2NvcHlcRW5kb21ldHJpb3Npcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Laparoscopy/evaluation.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGFwYXJvc2NvcHlcZXZhbHVhdGlvbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Laparoscopy/Fibroid.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGFwYXJvc2NvcHlcRmlicm9pZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Laparoscopy/Hysterectomy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGFwYXJvc2NvcHlcSHlzdGVyZWN0b215LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Laparoscopy/Hysterectomy1.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGFwYXJvc2NvcHlcSHlzdGVyZWN0b215MS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Laparoscopy/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGFwYXJvc2NvcHlcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Laparoscopy/Myomectomy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGFwYXJvc2NvcHlcTXlvbWVjdG9teS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Laparoscopy/OCyst.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGFwYXJvc2NvcHlcT0N5c3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Laparoscopy/Sterilization.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGFwYXJvc2NvcHlcU3RlcmlsaXphdGlvbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Laparoscopy/Torsion.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGFwYXJvc2NvcHlcVG9yc2lvbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Laparoscopy/TubalRc.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGFwYXJvc2NvcHlcVHViYWxSYy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Laparoscopy/UterinePolyps.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGFwYXJvc2NvcHlcVXRlcmluZVBvbHlwcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Laparoscopy/UterineSepta.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGFwYXJvc2NvcHlcVXRlcmluZVNlcHRhLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Obstetric/index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT2JzdGV0cmljXGluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Obstetric/obstetric.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT2JzdGV0cmljXG9ic3RldHJpYy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Pregnancy/CDelivery.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJlZ25hbmN5XENEZWxpdmVyeS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Pregnancy/ConceptionalCare.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJlZ25hbmN5XENvbmNlcHRpb25hbENhcmUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Pregnancy/CovidSafe.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJlZ25hbmN5XENvdmlkU2FmZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Pregnancy/DPregnancy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJlZ25hbmN5XERQcmVnbmFuY3kuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Pregnancy/HPregnancyCare.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJlZ25hbmN5XEhQcmVnbmFuY3lDYXJlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Pregnancy/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJlZ25hbmN5XEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Pregnancy/NormalDelivery.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJlZ25hbmN5XE5vcm1hbERlbGl2ZXJ5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Pregnancy/PostPregnancyCare.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJlZ25hbmN5XFBvc3RQcmVnbmFuY3lDYXJlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Pregnancy/PrePregnancyCare.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJlZ25hbmN5XFByZVByZWduYW5jeUNhcmUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Pregnancy/Prolapse.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJlZ25hbmN5XFByb2xhcHNlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Pregnancy/VBAC.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJlZ25hbmN5XFZCQUMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Pregnancy/YogaExercise.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJlZ25hbmN5XFlvZ2FFeGVyY2lzZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Radiology/index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmFkaW9sb2d5XGluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Radiology/radiology.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmFkaW9sb2d5XHJhZGlvbG9neS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Services/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2VydmljZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Shared/_appointment.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9hcHBvaW50bWVudC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Shared/_askQuestion.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9hc2tRdWVzdGlvbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Shared/_faq.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9mYXEuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Shared/_fertility.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9mZXJ0aWxpdHkuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Shared/_gynae.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9neW5hZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Shared/_laparoscopy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9sYXBhcm9zY29weS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Shared/_Layout1.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQxLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Shared/_obstetric.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9vYnN0ZXRyaWMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Shared/_pregnancy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9wcmVnbmFuY3kuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Shared/_radiology.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9yYWRpb2xvZ3kuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Shared/_services.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9zZXJ2aWNlcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Shared/_sideBar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9zaWRlQmFyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Shared/_sideFertility.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9zaWRlRmVydGlsaXR5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Shared/_sideLaparoscopy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9zaWRlTGFwYXJvc2NvcHkuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Shared/_ultrasound.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF91bHRyYXNvdW5kLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Ultrasound/gynaeultrasound.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVWx0cmFzb3VuZFxneW5hZXVsdHJhc291bmQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Ultrasound/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVWx0cmFzb3VuZFxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/Ultrasound/radiology.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVWx0cmFzb3VuZFxyYWRpb2xvZ3kuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Tavarageri/TNHWeb-main/TNH_Web/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 

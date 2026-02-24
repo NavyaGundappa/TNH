@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>@ViewBag.Title</title>
+    <meta name="description" content="@ViewBag.Description" />
+    <meta name="keywords" content="@ViewBag.Keyword" />
+    <meta name="author" content="Mohon G">
+    <meta name="robots" content="All,Follows">
+    <meta name="google-site-verification" content="" />
+    <link rel="shortcut icon" href="~/img/favicon.png" type="image/x-icon">
+    <link href="~/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="~/css/font-awesome.min.css" rel="stylesheet" />
+    <link href="~/css/themify-icons.css" rel="stylesheet" />
+    <link href="~/css/magnific-popup.css" rel="stylesheet" />
+    <link href="~/css/owl.carousel.min.css" rel="stylesheet" />
+    <link href="~/css/owl.theme.default.min.css" rel="stylesheet" />
+    <link href="~/css/animate.css" rel="stylesheet" />
+    <link href="~/css/bootsnav.css" rel="stylesheet" />
+    <link href="~/style.css" rel="stylesheet">
+    <link href="~/css/floating-wpp.css" rel="stylesheet" />
+    <link href="~/css/responsive.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="~/TNH_Web.styles.css" asp-append-version="true" />
+</head>
+
+<body>
+    <div id="myButton"></div>
+    <div class="top-bar-area bg-dark one-line text-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 col-sm-5 address-info">
+                    <div class="info box">
+                        <ul>
+                            <li>
+                                <a href="~/aboutus" style="font-size: 20px;"> <b>Tavargeri Nursing Home Pvt Ltd</b></a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-md-8 col-sm-7 link text-right text-light1">
+                    <span style="display:inline-block; margin-right: 15px;">
+                        <a href="#"><i class="ti-headphone-alt"></i> 9110608216</a>
+                    </span>
+
+                    <div class="header-social" style="display:inline-block;">
+                        <ul style="margin: 0; padding: 0; list-style: none;">
+                            <li style="display: inline-block; margin-left: 10px;">
+                                <a href="https://www.facebook.com/Tavargerinursinghome/" target="_blank"
+                                    style="color: #fff;">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                            </li>
+                            <li style="display: inline-block; margin-left: 10px;">
+                                <a href="https://x.com/Tavargeri_NH" target="_blank" style="color: #fff;">
+                                    <i class="fa-brands fa-x-twitter"></i>
+                                </a>
+                            </li>
+                            <li style="display: inline-block; margin-left: 10px;">
+                                <a href="https://www.instagram.com/tavargeri_nursing_home/" target="_blank"
+                                    style="color: #fff;">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                            </li>
+                            <li style="display: inline-block; margin-left: 10px;">
+                                <a href="" target="_blank" style="color: #fff;">
+                                    <i class="fab fa-youtube"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modern Navigation -->
+    <nav class="modern-nav">
+        <div class="container-fluid px-0">
+            <div class="main-nav">
+                <div class="logo-section">
+                    <a href="~/"><img src="~/img/logo.jpeg" alt="TNH - the complete Gynaecologist"></a>
+                </div>
+
+                <button class="mobile-toggle" id="mobileToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+
+                <div class="nav-right-section" id="navRightSection">
+                    <ul class="nav-menu" id="navMenu">
+                        <li class="nav-item">
+                            <a href="~/" class="nav-link">Home</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a href="#" class="nav-link has-submenu">Services</a>
+                            <div class="mega-menu">
+                                <button class="mega-menu-close" id="megaMenuClose">
+                                    <i class="fas fa-times"></i>
+                                </button>
+                                <div class="mega-menu-container">
+                                    <div class="mega-menu-left">
+                                        <ul class="services-list" id="servicesList">
+                                            <!-- Services list will be populated by JavaScript -->
+                                        </ul>
+                                    </div>
+                                    <div class="mega-menu-right" id="submenuContent">
+                                        <!-- Submenu content will be loaded here -->
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="nav-item">
+                            <a href="#" class="nav-link">Gallery</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a href="~/doctors" class="nav-link">Our Doctors</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a href="~/aboutus" class="nav-link">About</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a href="~/appointment" class="nav-link">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    @RenderBody()
+
+    <div class="maps-area">
+        <div class="container-full">
+            <div class="row">
+                <div class="google-maps">
+                    @*<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.9520800967152!2d77.59215111482135!3d12.910801490895766!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0xf3d7c9ee06626749!2sUSHA%20SPECIALTY%20CLINIC%20(Fertility%20%26%20IVF%20Clinic)!5e0!3m2!1sen!2sin!4v1590416141643!5m2!1sen!2sin" width="100%" height="300" frameborder="0" style="border:0;" allowfullscreen="" aria-hidden="false" tabindex="0"></iframe>*@
+                </div>
+            </div>
+        </div>
+    </div>
+
+    </div>
+    <footer class="bg-dark default-padding text-light">
+        <div class="container">
+            <div class="row">
+                <div class="equal-height col-md-4 col-sm-6 item">
+                    <div class="f-item contact">
+                        <h1>Tavargeri Nursing home pvt Ltd</h1>
+                        <ul>
+                            <li>
+                                <a href="https://maps.google.com/?q=Near+K+C+Park+Post+office,+Behind+R+N+Shetty+Stadium+Dharwad+-+580008"
+                                    target="_blank">
+                                    <span>
+                                        <i class="fa fa-map-marker"></i>
+                                        Near K C Park Post office, Behind R N Shetty Stadium Dharwad - 580008
+                                    </span>
+                                </a>
+                            </li>
+                            <li>
+                                <span><i class="fa fa-phone"></i> +91-9110608216</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="f-item about">
+                        <ul>
+                            <li>
+                                <a href="https://www.facebook.com/Tavargerinursinghome/" target="_blank"><i
+                                        class="fab fa-facebook-f"></i></a>
+                            </li>
+                            <li>
+                                <a href="https://x.com/Tavargeri_NH" target="_blank"><i
+                                        class="fa-brands fa-x-twitter"></i></a>
+                            </li>
+                            <li>
+                                <a href="https://www.instagram.com/tavargeri_nursing_home/" target="_blank"><i
+                                        class="fab fa-instagram"></i></a>
+                            </li>
+                            <li>
+                                <a href="" target="_blank"><i class="fab fa-youtube"></i></a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="equal-height col-md-3 col-sm-6 item">
+                    <div class="f-item link">
+                        <h4 class="widget-title">Services</h4>
+                        <ul>
+                            <li>
+                                <a href="" title="IVF Fertility Treatment in Bangalore">Infertility
+                                    Treatment</a>
+                            </li>
+                            <li>
+                                <a href="~/laparoscopy" title="Laparoscopy Treatment in Bangalore">Gynae Laparoscopy</a>
+                            </li>
+                            <li>
+                                <a href="~/paediatric-services"
+                                    title="Pregnancy Care, Fertility Clinic in Bangalore">Paediatric Services</a>
+                            </li>
+                            <li>
+                                <a href="~/ultrasound-scanning"
+                                    title="Pregnancy Care, Fertility Clinic in Bangalore">Ultrasound Scanning</a>
+                            </li>
+                            <li>
+                                <a href="~/womens-health" title="General Gynae, Fertility Clinic in Bangalore">Women
+                                    Health</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="equal-height col-md-2 col-sm-6 item">
+                    <div class="f-item link">
+                        <h4 class="widget-title">OTHER LINKS</h4>
+                        <ul>
+                            <li>
+                                <a href="~/aboutus">About TNH</a>
+                            </li>
+                            <li>
+                                <a href="~/faq">FAQ</a>
+                            </li>
+                            <li>
+                                <a href="~/disclaimer">Disclaimer</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="footer-bottom text-center">
+                    <div class="col-md-4">
+                        <p>&copy; @DateTime.Today.Year All right reserved. TNH</p>
+                    </div>
+                    <div class="col-md-8 text-right">
+                        <p>Developed and promoted by <a href="https://adamyacare.com" target="_blank">Adamya Care</a>
+                        </p>
+                    </div>
+                    <div class="clearfix"></div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Services Data -->
+    <script>
+        const servicesData = {
+            "pregnancyCare": {
+                title: "Pregnancy Care & Delivery",
+                link: "/pregnancy-care-delivery",
+                items: [
+                    { title: "Regular Prenatal checkups", link: "/pregnancy-care-delivery#prenatal-checkups" },
+                    { title: "High Risk Pregnancy Management", link: "/pregnancy-care-delivery#high-risk" },
+                    { title: "Painless Labour \"LABOUR ANALGESIA\"", link: "/pregnancy-care-delivery#labour-analgesia" },
+                    { title: "Comprehensive Pregnancy Care", link: "/pregnancy-care-delivery#comprehensive-care" },
+                    { title: "Pre-Eclampsia management", link: "/pregnancy-care-delivery#pre-eclampsia" },
+                    { title: "Cervical Encerclage for cervical Incompetence", link: "/pregnancy-care-delivery#cervical-encerclage" },
+                    { title: "Bad obstetrics history", link: "/pregnancy-care-delivery#bad-obstetrics-history" },
+                    { title: "Repeated pregnancy loss", link: "/pregnancy-care-delivery#repeated-loss" },
+                    { title: "Antenatal and Postnatal Physiotherapy", link: "/pregnancy-care-delivery#physiotherapy" },
+                    { title: "Safe Normal and Assisted vacuum delivery", link: "/pregnancy-care-delivery#safe-delivery" },
+                    { title: "Safe cesarean Delivery", link: "/pregnancy-care-delivery#cesarean-delivery" },
+                    { title: "Postnatal care", link: "/pregnancy-care-delivery#postnatal-care" },
+                    { title: "Breast feeding and Lactation assistance", link: "/pregnancy-care-delivery#lactation-assistance" }
+                ]
+            },
+            "infertility": {
+                title: "Infertility/Fertility work up",
+                link: "/Infertility/pre-conception-counselling",
+                items: [
+                    { title: "Pre Conception counselling", link: "/Infertility/pre-conception-counselling" },
+                    { title: "Menstrual & Hormonal Disorder Evaluation / Management", link: "/Infertility/MHD-evaluation-management" },
+                    { title: "Fertility Workup for Couple", link: "/Infertility/fertility-workup" },
+                    { title: "Follicular Study", link: "/Infertility/follicular-study" },
+                    { title: "IUI lab services", link: "/Infertility/intra-uterine-insemination-iui" },
+                    { title: "Sexual Health and Sexual Disorders Management", link: "/Infertility/sexual-health" }
+                ]
+            },
+            "laparoscopy": {
+                title: "Gynecologic Laparoscopy",
+                link: "/gynaelaparoscopy/diagnostic-laparoscopy-surgery",
+                items: [
+                    { title: "Diagnostic Hysterolaproscopy & Treatment", link: "/gynaelaparoscopy/diagnostic-laparoscopy-surgery" },
+                    { title: "Evaluation of Infertility treatment", link: "/gynaelaparoscopy/evaluation-of-infertility" },
+                    { title: "Evaluation of Endometriosis and Treatment", link: "/gynaelaparoscopy/endometriosis" },
+                    { title: "Ovarian cyst", link: "/gynaelaparoscopy/ovarian-cyst" },
+                    { title: "Tubal ligation", link: "/gynaelaparoscopy/tubal-ligation" },
+                    { title: "Hysterectomy", link: "/gynaelaparoscopy/total-laparoscopic-hysterectomy" },
+                    { title: "Ectopic Pregnancy", link: "/gynaelaparoscopy/ectopic-pregnancy" },
+                    { title: "Uterine fibroid", link: "/gynaelaparoscopy/fibroid-uterus" },
+                    { title: "Adnexal Mass", link: "/gynaelaparoscopy/adnexal-mass" }
+                ]
+            },
+            "obstetricsUltrasound": {
+                title: "Obstetrics Ultrasound",
+                link: "/obstetric-scanning",
+                items: [
+                    { title: "Dating scan/ viability scan", link: "/obstetric-scanning/#dating" },
+                    { title: "First trimester screening", link: "/obstetric-scanning/#first-trimester" },
+                    { title: "3D/4D Genetic Sonogram", link: "/obstetric-scanning/#genetic-sonogram" },
+                    { title: "TIFFA/MTAS/Anomaly scan", link: "/obstetric-scanning/#anomaly-scan" },
+                    { title: "Fetal Echocardiography", link: "/obstetric-scanning/#fetal-echo" },
+                    { title: "Neurosonogram", link: "/obstetric-scanning/#neurosonogram" },
+                    { title: "Growth Scan", link: "/obstetric-scanning/#growth-scan" },
+                    { title: "Fetal Doppler", link: "/obstetric-scanning/#fetal-doppler" },
+                    { title: "Rh Negative pregnancy monitoring", link: "/obstetric-scanning/#rh-negative" },
+                    { title: "Twin Pregnancy scans", link: "/obstetric-scanning/#twin-pregnancy" },
+                    { title: "High Risk pregnancies monitoring", link: "/obstetric-scanning/#high-risk-pregnancies-monitoring" },
+                    { title: "Fetal 3D Scans", link: "/obstetric-scanning/#fetal-3d" },
+                    { title: "Genetic Counselling", link: "/obstetric-scanning/#genetic-counselling" },
+                    { title: "Noninvasive prenatal screening", link: "/obstetric-scanning/#noninvasive" }
+                ]
+            },
+            "gynecologyUltrasound": {
+                title: "Gynecology Ultrasound",
+                link: "/gynae-ultrasound",
+                items: [
+                    { title: "Pelvis Scan", link: "/gynae-ultrasound/#pelvis" },
+                    { title: "Uterus 3D Scan", link: "/gynae-ultrasound/#uterus-3d" },
+                    { title: "Follicular Study", link: "/gynae-ultrasound/#follicular" }
+                ]
+            },
+            "radiologyUltrasound": {
+                title: "Radiology Ultrasound",
+                link: "/radiology-scanning",
+                items: [
+                    { title: "Abdomen and pelvis scans", link: "/radiology-scanning/#abdomen-pelvis" },
+                    { title: "Breast scan", link: "/radiology-scanning/#breast" },
+                    { title: "Thyroid scan", link: "/radiology-scanning/#thyroid" },
+                    { title: "Limbs/carotid Doppler scan", link: "/radiology-scanning/#doppler" },
+                    { title: "New born screening", link: "/radiology-scanning/#newborn" }
+                ]
+            },
+            "gynecology": {
+                title: "Gynecology",
+                link: "/Gynecology",
+                items: [
+                    { title: "Fibroids and its complications", link: "/Gynecology#fibroids" },
+                    { title: "Menstrual Disorders", link: "/Gynecology#menstrual-disorders" },
+                    { title: "PCO", link: "/Gynecology#pco" },
+                    { title: "Endometriosis", link: "/Gynecology#endometriosis" },
+                    { title: "Adenomyosis", link: "/Gynecology#adenomyosis" },
+                    { title: "Pelvic Inflammatory Disease", link: "/Gynecology#pid" },
+                    { title: "Uterine Prolapse", link: "/Gynecology#uterine-prolapse" },
+                    { title: "Menopause", link: "/Gynecology#menopause" },
+                    { title: "Mid Life Crisis", link: "/Gynecology#mid-life-crisis" },
+                    { title: "Contraception", link: "/Gynecology#contraception" },
+                    { title: "Screening for Cervical and Breast malignancy", link: "/Gynecology#screening" },
+                    { title: "Pap Smear", link: "/Gynecology#pap-smear" },
+                    { title: "Pap Smear + HPV DNA", link: "/Gynecology#pap-hpv" },
+                    { title: "Vaginal Hysterectomy", link: "/Gynecology#vaginal-hysterectomy" },
+                    { title: "Total Abdominal Hysterectomy", link: "/Gynecology#abdominal-hysterectomy" },
+                    { title: "Laparoscopic Hysterectomy", link: "/Gynecology#laparoscopic-hysterectomy" },
+                    { title: "Myomectomy", link: "/Gynecology#myomectomy" },
+                    { title: "Endometrial/Ovarian/Cervical Cancer surgeries", link: "/Gynecology#cancer-surgeries" },
+                    { title: "Breast cancer surgeries", link: "/Gynecology#breast-cancer-surgeries" }
+                ]
+            },
+            "sustainableMenstrual": {
+                title: "Sustainable Menstrual Practices",
+                link: "/sustainable-menstrual-practices",
+                items: [
+                    { title: "Menstrual Cups", link: "/sustainable-menstrual-practices#menstrual-cups" },
+                    { title: "Mirena", link: "/sustainable-menstrual-practices#mirena" },
+                    { title: "Emily", link: "/sustainable-menstrual-practices#emily" },
+                    { title: "IUD", link: "/sustainable-menstrual-practices#iud" }
+                ]
+            },
+            "pediatricServices": {
+                title: "Pediatric Services",
+                link: "/paediatric-services",
+                items: [
+                    { title: "Newborn Care", link: "/paediatric-services#newborn-care" },
+                    { title: "Vaccination Services", link: "/paediatric-services#vaccination" },
+                    { title: "Child Growth Monitoring", link: "/paediatric-services#growth-monitoring" },
+                    { title: "Common Childhood Illnesses", link: "/paediatric-services#childhood-illnesses" },
+                    { title: "Nutritional Counseling", link: "/paediatric-services#nutrition-counseling" },
+                    { title: "Developmental Assessment", link: "/paediatric-services#developmental-assessment" }
+                ]
+            }
+        };
+
+        // Initialize the services menu
+        document.addEventListener('DOMContentLoaded', function () {
+            const servicesList = document.getElementById('servicesList');
+            const submenuContent = document.getElementById('submenuContent');
+            const megaMenu = document.querySelector('.mega-menu');
+            const megaMenuClose = document.getElementById('megaMenuClose');
+            const mobileToggle = document.getElementById('mobileToggle');
+            const navRightSection = document.getElementById('navRightSection');
+            const navMenu = document.querySelectorAll('.nav-link.has-submenu');
+
+            // Populate services list
+            let firstService = null;
+            for (const [key, service] of Object.entries(servicesData)) {
+                const li = document.createElement('li');
+                li.className = 'service-item';
+                li.dataset.service = key;
+
+                const link = document.createElement('a');
+                link.href = service.link;
+                link.className = 'service-link';
+                link.textContent = service.title;
+
+                // Removed the badge/count display
+
+                li.appendChild(link);
+                servicesList.appendChild(li);
+
+                if (!firstService) {
+                    firstService = key;
+                }
+            }
+
+            // Show first service by default
+            if (firstService) {
+                showServiceContent(firstService);
+                servicesList.querySelector(`[data-service="${firstService}"]`).classList.add('active');
+            }
+
+            // Add hover events to service items
+            servicesList.querySelectorAll('.service-item').forEach(item => {
+                item.addEventListener('mouseenter', function () {
+                    // Remove active class from all items
+                    servicesList.querySelectorAll('.service-item').forEach(i => {
+                        i.classList.remove('active');
+                    });
+
+                    // Add active class to current item
+                    this.classList.add('active');
+
+                    // Show corresponding content
+                    const serviceKey = this.dataset.service;
+                    showServiceContent(serviceKey);
+                });
+
+                // Click event for mobile
+                item.addEventListener('click', function (e) {
+                    if (window.innerWidth <= 992) {
+                        e.preventDefault();
+                        const serviceKey = this.dataset.service;
+                        showServiceContent(serviceKey);
+
+                        servicesList.querySelectorAll('.service-item').forEach(i => {
+                            i.classList.remove('active');
+                        });
+                        this.classList.add('active');
+                    }
+                });
+            });
+
+            // Mobile menu toggle
+            mobileToggle.addEventListener('click', function () {
+                navRightSection.classList.toggle('active');
+            });
+
+            // Mega menu close button
+            if (megaMenuClose) {
+                megaMenuClose.addEventListener('click', function () {
+                    megaMenu.classList.remove('active');
+                    navRightSection.classList.remove('active');
+                });
+            }
+
+            // Close mobile menu when clicking outside
+            document.addEventListener('click', function (event) {
+                if (!navRightSection.contains(event.target) && !mobileToggle.contains(event.target)) {
+                    navRightSection.classList.remove('active');
+                }
+
+                if (window.innerWidth <= 992 && !megaMenu.contains(event.target) &&
+                    !event.target.classList.contains('nav-link') &&
+                    !event.target.classList.contains('mega-menu-close')) {
+                    megaMenu.classList.remove('active');
+                }
+            });
+
+            // Mobile mega menu toggle
+            navMenu.forEach(link => {
+                link.addEventListener('click', function (e) {
+                    if (window.innerWidth <= 992) {
+                        e.preventDefault();
+                        const megaMenu = this.closest('.nav-item').querySelector('.mega-menu');
+                        if (megaMenu) {
+                            megaMenu.classList.toggle('active');
+                        }
+                    }
+                });
+            });
+
+            function showServiceContent(serviceKey) {
+                const service = servicesData[serviceKey];
+
+                let html = `<h3 class="submenu-title">${service.title}</h3>`;
+
+                // Determine layout based on number of items
+                if (service.items.length > 10) {
+                    // Two columns for many items
+                    html += `<div class="submenu-grid">`;
+
+                    // Split items into two columns
+                    const midIndex = Math.ceil(service.items.length / 2);
+                    const firstColumn = service.items.slice(0, midIndex);
+                    const secondColumn = service.items.slice(midIndex);
+
+                    html += `
+                        <div class="submenu-column">
+                            <ul class="submenu-list">
+                                ${firstColumn.map(item => `
+                                    <li><a href="${item.link}">${item.title}</a></li>
+                                `).join('')}
+                            </ul>
+                        </div>
+                        <div class="submenu-column">
+                            <ul class="submenu-list">
+                                ${secondColumn.map(item => `
+                                    <li><a href="${item.link}">${item.title}</a></li>
+                                `).join('')}
+                            </ul>
+                        </div>
+                    `;
+
+                    html += `</div>`;
+                } else {
+                    // Single column for fewer items
+                    html += `<div class="single-column">`;
+                    html += `<ul class="submenu-list">`;
+                    html += service.items.map(item => `
+                        <li><a href="${item.link}">${item.title}</a></li>
+                    `).join('');
+                    html += `</ul>`;
+                    html += `</div>`;
+                }
+
+                submenuContent.innerHTML = html;
+            }
+        });
+    </script>
+
+    <script src="~/js/jquery-1.12.4.min.js"></script>
+    <script src="~/js/bootstrap.min.js"></script>
+    <script src="~/js/equal-height.min.js"></script>
+    <script src="~/js/jquery.appear.js"></script>
+    <script src="~/js/jquery.easing.min.js"></script>
+    <script src="~/js/jquery.magnific-popup.min.js"></script>
+    <script src="~/js/modernizr.custom.13711.js"></script>
+    <script src="~/js/owl.carousel.min.js"></script>
+    <script src="~/js/wow.min.js"></script>
+    <script src="~/js/progress-bar.min.js"></script>
+    <script src="~/js/isotope.pkgd.min.js"></script>
+    <script src="~/js/imagesloaded.pkgd.min.js"></script>
+    <script src="~/js/count-to.js"></script>
+    <script src="~/js/bootsnav.js"></script>
+    <script src="~/js/main.js"></script>
+
+    <script>
+        function ShowProfile() {
+            var panel = $('#dvProfile');
+            $(panel).toggle(1000);
+        }
+        function ShowF2FAppointment() {
+            var dvShow = $('#dvAppointment');
+            var dvHide = $('#dvOnlineAppointment');
+            $(dvShow).toggle(1000);
+        }
+        function ShowOnlineAppointment() {
+            var dvShow = $('#dvOnlineAppointment');
+            var dvHide = $('#dvAppointment');
+            $(dvShow).show(1000);
+            $(dvHide).hide(1000);
+        }
+    </script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+
+</html>

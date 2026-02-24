@@ -1,0 +1,55 @@
+﻿@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    ViewBag.Title = "Care Clinic";
+    ViewBag.Description = "";
+    ViewBag.Keyword = "";
+}
+<div class="breadcrumb-area shadow dark bg-fixed text-center text-light" style="background-image: url(../../assets/img/slider1.jpg);">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12 col-md-12">
+                <h1>Disclaimer</h1>
+                <ul class="breadcrumb">
+                    <li><a href="~/"><i class="fas fa-home"></i> Home</a></li>                    
+                    <li class="active">Disclaimer</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- End Breadcrumb -->
+<!-- Start Blog
+  ============================================= -->
+<div class="blog-area single full-blog right-sidebar full-blog default-padding">
+    <div class="container">
+        <div class="row">
+            <div class="blog-items">
+                <div class="blog-content col-md-8">
+                    <div class="item">
+                        <div class="info">
+                            <div class="title">
+                                <h3>
+                                    <a href="#">Disclaimer </a>
+                                </h3>
+                            </div>
+                            <div class="alert alert-danger">
+                                <p>
+                                    The data contained in this document is for general references only and is meant for readers in India only.  It may refer to diagnostic techniques, therapeutics or indications and pharmaceutical products not yet registered or approved in a given country and overtime, the currency and completeness of the data may change.  The said content data is not in anyway influencing anymore for their decisions.  Care clinic accepts no liability for any loss, damage or compensation claims in connection with any act or omission by anyone based on information contained in or derived through use of this website.  The information provided in this booklet does not replace any of the information or an advice provided by the medical practitioner and other members of healthcare team.  Your doctor will determine the best diagnosis, medications and course of action for you based on your requirements and conditions.
+                                </p>
+                            </div>
+                           
+                        </div>                       
+                    </div>
+                </div>
+                <!-- Start Sidebar -->
+                <div class="sidebar col-md-4">
+                    <aside>
+                        @{Html.RenderPartial("~/Views/shared/_sideBar.cshtml"); }                       
+                    </aside>
+                </div>
+                <!-- End Start Sidebar -->
+            </div>
+        </div>
+    </div>
+</div>
+<!-- End Blog -->

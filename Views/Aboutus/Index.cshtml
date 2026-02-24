@@ -1,0 +1,137 @@
+﻿@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    ViewBag.Title = "Fertility Specialist Obstetrician Gynecologist in Bangalore";
+    ViewBag.Description = "TNH is the Senior Infertility Specialist, Obstetrician, Gynecologist, and one of the best IVF Specialist in Bangalore.";
+    ViewBag.Keyword = "IVF Fertility Clinic, Fertility Specialist in Bangalore, Infertility Treatment in Bangalore, Best Gynecologist in Bangalore, Best Obstetrician in Bangalore, Best Lady Doctors Clinic in Bangalore";
+}
+
+<style>
+    /* Section & Titles */
+    .about-section { padding: 80px 0; color: #444; background-color: #ffffff; }
+    .section-title { color: #014194; font-weight: 700; margin-bottom: 25px; text-transform: uppercase; position: relative; display: inline-block; }
+    .section-title::after { content: ''; display: block; width: 60px; height: 4px; background: #ff5e14; margin-top: 10px; }
+    
+    /* Founder Styles - Increased Size */
+    .founder-card { text-align: center; padding: 30px 20px; transition: all 0.4s ease; background: #fff; margin-bottom: 30px; border-radius: 15px; }
+    .founder-card:hover { transform: translateY(-10px); }
+    
+    .founder-img-container { 
+        width: 240px; /* Increased from 180px */
+        height: 240px; /* Increased from 180px */
+        margin: 0 auto 20px;
+        border-radius: 50%;
+        padding: 8px;
+        border: 2px solid #eee;
+        background: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+    }
+    .founder-img { 
+        width: 100%; 
+        height: 100%; 
+        border-radius: 50%; 
+        object-fit: cover; 
+        transition: transform 0.5s ease;
+    }
+    .founder-card:hover .founder-img { transform: scale(1.05); }
+
+    .founder-name { font-size: 1.4rem; font-weight: 700; color: #014194; margin-bottom: 8px; }
+    .founder-designation { font-size: 1rem; color: #ff5e14; font-weight: 600; letter-spacing: 1px; }
+
+    /* Content Styling */
+    .highlight-text { color: #014194; font-weight: 600; }
+    .motto-card { 
+        background: linear-gradient(135deg, #014194 0%, #002a5c 100%); 
+        color: white; 
+        padding: 40px; 
+        border-radius: 15px; 
+        margin-top: 50px; 
+        box-shadow: 0 10px 30px rgba(1, 65, 148, 0.2);
+    }
+</style>
+
+<div class="breadcrumb-area shadow dark bg-fixed text-center text-light" style="background-image: url(../../images/header/about-us.png);">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12">
+                <h1>TNH Cares For You</h1>
+                <ul class="breadcrumb">
+                    <li><a href="~/" title="IVF Fertility Clinic, Fertility Specialist in Bangalore, Infertility Treatment in Bangalore, Best Gynecologist in Bangalore, Best Obstetrician in Bangalore, Best Lady Doctors Clinic in Bangalore"><i class="fas fa-home"></i> Home</a></li>
+                    <li class="active">About Us</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<section class="about-section">
+    <div class="container">
+        <div class="row mb-5">
+            <div class="col-lg-12">
+                <h2 class="section-title">ABOUT TAVARGERI NURSING HOME PVT. LTD.</h2>
+                <p class="lead">Tavargeri Nursing Home private limited is a premier Maternity Hospital rendering Obstetric Gynec and Neonatal Services for the last 3 decades. </p>
+                <p>We are a team of 6 Gynecologists, 4 Paediatricians, Fetal Medicine Consultants, Radiologists, and Pathologists providing Comprehensive Care. </p>
+                <p>Our unit has the honour of being recognized by the <span class="highlight-text">All India Federation of Obstetric and Gynaecological Societies of India (FOGSI)</span> Mumbai for Ultra Sound Training. </p>
+            </div>
+        </div>
+
+        <div class="row text-center mb-4">
+            <div class="col-lg-12">
+                <h2 class="section-title">Our Esteemed Founders</h2>
+            </div>
+        </div>
+        
+        <div class="row justify-content-center">
+            <div class="col-md-4">
+                <div class="founder-card">
+                    <div class="founder-img-container shadow-sm">
+                        <img src="~/img/doctors/Patrons/Dr. M N Tavargeri.png" alt="Dr. Madan Mohan Tavargeri" class="founder-img" onerror="this.src='https://via.placeholder.com/240x240?text=Dr.+Madan+Mohan';">
+                    </div>
+                    <div class="founder-name">Dr. Madan Mohan Tavargeri</div>
+                    <div class="founder-designation">Founder & Senior Consultant</div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="founder-card">
+                    <div class="founder-img-container shadow-sm">
+                        <img src="~/img/doctors/Patrons/Dr. K M Tavargeri.png" alt="Dr. Kumud Tavargeri" class="founder-img" onerror="this.src='https://via.placeholder.com/240x240?text=Dr.+Kumud';">
+                    </div>
+                    <div class="founder-name">Dr. Kumud Tavargeri</div>
+                    <div class="founder-designation">Founder & Senior Consultant</div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="founder-card">
+                    <div class="founder-img-container shadow-sm">
+                        <img src="~/img/doctors/Patrons/Dr. I V Tavargeri.jpg" alt="Dr. Indumati Tavargeri" class="founder-img" onerror="this.src='https://via.placeholder.com/240x240?text=Dr.+Indumati';">
+                    </div>
+                    <div class="founder-name">Dr. Indumati Tavargeri</div>
+                    <div class="founder-designation">Founder & Senior Consultant</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row mt-5 pt-4">
+            <div class="col-md-6">
+                <h4 class="highlight-text mb-3"><i class="fas fa-hospital mr-2"></i> Clinical Excellence</h4>
+                <ul class="list-unstyled">
+                    <li class="mb-2"><i class="fas fa-check-circle text-success mr-2"></i> Well equipped Labour Rooms and Operation Theatre. </li>
+                    <li class="mb-2"><i class="fas fa-check-circle text-success mr-2"></i> 80 to 100 deliveries per month. </li>
+                    <li class="mb-2"><i class="fas fa-check-circle text-success mr-2"></i> Well equipped N I C U. </li>
+                    <li class="mb-2"><i class="fas fa-check-circle text-success mr-2"></i> NABH Recognized Level – I hospital. </li>
+                </ul>
+            </div>
+            <div class="col-md-6">
+                <p>We perform Tubectomy by both Mini Lap and Laparoscopy, and specialized Infertility workups. </p>
+                <p>Our Hospital is empaneled under many Private and Third party insurance companies for <strong>Cashless Services</strong>. </p>
+            </div>
+        </div>
+
+        <div class="motto-card text-center">
+            <h3 class="text-white mb-3">Our Motto</h3>
+            <p class="lead mb-0">“Safe Obstetric and Delivery Services” and comprehensive Women and Child Care Hospital. </p>
+        </div>
+    </div>
+</section>

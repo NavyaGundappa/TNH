@@ -1,0 +1,93 @@
+@{
+    // Updating the ViewBag for SEO for Pediatric Services
+    ViewBag.Title = "Comprehensive Pediatric Services | Level II NICU & PICU at TNH";
+    
+    // Updating the description
+    ViewBag.Description = "Expert pediatric care at TNH, ranging from general newborn and child healthcare to specialized Level II NICU and PICU intensive care.";
+    
+    // Updating keywords
+    ViewBag.Keyword = "Pediatric Services, Newborn Care, NICU, PICU, Level II Neonatal Care, Child Health, TNH Pediatrics";
+    
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="breadcrumb-area shadow dark bg-fixed text-center text-light"
+    style="background-image: url(../../images/header/hero-slide.jpg);">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12 col-md-12">
+                <h1>TNH Cares For Your Little Ones</h1>
+                <ul class="breadcrumb">
+                    <li><a href="~/" title="Best Hospital in Bangalore"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="~/pediatric-services" title="Pediatric Services">Pediatric Services</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="blog-area single full-blog right-sidebar default-padding">
+    <div class="container">
+        <div class="row">
+            <div class="blog-items">
+                <div class="blog-content col-md-8">
+                    <div class="item">
+                        <div class="title">
+                            <h1>
+                                <a href="#" title="Pediatric Services and Intensive Care">Pediatric Services</a>
+                            </h1>
+                        </div>
+                        
+                        <div class="info">
+                            <h3>General Care of Newborns and Children</h3>
+                            <h4>Holistic Child Wellness</h4>
+                            <p>
+                                At TNH, we provide comprehensive healthcare for children from birth through adolescence. 
+                                Our general pediatric services include routine health check-ups, immunizations, 
+                                and monitoring of physical and developmental milestones.
+                            </p>
+                            <p>
+                                We believe in a family-centered approach, ensuring that parents are well-informed 
+                                about nutrition, hygiene, and preventive care to support their child's 
+                                healthy growth and long-term well-being.
+                            </p>
+
+                            <h3>Specialized Intensive Care</h3>
+                            
+                            <h4>Level II NICU (Neonatal Intensive Care Unit)</h4>
+                            <p>
+                                Our Level II NICU is a specialized nursery designed for newborn infants who 
+                                need a higher level of medical care. This includes premature babies born at or 
+                                after 32 weeks, or those recovering from more serious conditions.
+                            </p>
+                            <p>
+                                Our facility is equipped with advanced monitoring technology and staffed by 
+                                experienced neonatologists and nurses to provide respiratory support, 
+                                intravenous medications, and specialized feeding assistance.
+                            </p>
+
+                            <h4>Level II PICU (Pediatric Intensive Care Unit)</h4>
+                            <p>
+                                The PICU provides a high level of intensive medical monitoring and care for 
+                                infants, children, and adolescents who are critically ill or injured. 
+                            </p>
+                            <p>
+                                Our Level II PICU is prepared to manage complex cases requiring close 
+                                observation and specialized interventions, ensuring that every child 
+                                receives the highest standard of medical attention during their recovery.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sidebar col-md-4">
+                    <aside>
+                        @{
+                            Html.RenderPartial("~/Views/shared/_sideBar.cshtml");
+                        }
+                    </aside>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

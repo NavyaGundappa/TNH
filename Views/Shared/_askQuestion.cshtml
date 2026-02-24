@@ -1,0 +1,87 @@
+﻿@model TNH_Web.Models.ContactVM
+    <div>
+        <h3>
+            <a href="#">How can we help you better ..</a>
+        </h3>
+        <div>
+            @{
+                if (ViewBag.Status != null)
+                {
+                    if (ViewBag.Status == 1)
+                    {
+                        <div class="alert alert-success">
+                            <b>Thank you for your mail. We shall get in touch with you very shortly.</b>
+                        </div>
+                    }
+                    else
+                    {
+                        <div class="alert alert-danger">
+                            <b>Sorry!! Unable to process your request.</b>
+                        </div>
+                    }
+                }
+            }
+        </div>
+        <div class="alert alert-success">
+            <div style="padding:10px">
+                <!-- Contact Form -->
+                @using (Html.BeginForm("Index", "Askaquestion", FormMethod.Post))
+                {
+                    @Html.AntiForgeryToken()
+                    @Html.ValidationSummary(true)
+                    <div class="row">
+                        <div class="col-md-12">
+                            <div class="form-group">
+                                <label>Name <small>*</small></label>
+                                @Html.TextBoxFor(m => m.Name, new { @class = "form-control", placeholder = "Full Name", maxlength = 100, required = "required" })
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-12">
+                            <div class="form-group">
+                                <label>Email <small>*</small></label>
+                                @Html.TextBoxFor(m => m.Email, new { @class = "form-control required", placeholder = "Email ID", maxlength = 100, required = "required", type = "email" })
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-12">
+                            <div class="form-group">
+                                <label>Phone</label>
+                                @Html.TextBoxFor(m => m.Mobile, new { @class = "form-control required", placeholder = "Mobile No", minlength = 10, maxlength = 10, required = "required" })
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-12">
+                            <div class="form-group">
+                                <label>Message</label>
+                                @Html.TextAreaFor(m => m.Message, new { @class = "form-control required", placeholder = "Enter Message", rows = "5", required = "required" })
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="form-group">
+                                <img src="@Url.Action("Index","Captcha")" alt="image" />
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="form-group">
+                                @Html.TextBoxFor(m => m.StrCaptcha, new { @class = "form-control required", placeholder = "Enter Captcha", required = "required" })
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-12">
+                            <div class="form-group pull-right">
+                                <button type="submit" class="btn btn-primary" data-loading-text="Please wait...">Send your message</button>
+                            </div>
+                        </div>
+                    </div>                   
+                }
+                <div class="clearfix"></div>
+            </div>
+        </div>
+    </div>

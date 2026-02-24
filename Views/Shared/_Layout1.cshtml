@@ -1,0 +1,540 @@
+﻿<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>@ViewBag.Title</title>
+    <meta name="description" content="@ViewBag.Description" />
+    <meta name="keywords" content="@ViewBag.Keyword" />
+    <meta name="author" content="Mohon G">
+    <meta name="robots" content="All,Follows">
+    <meta name="google-site-verification" content="" />
+    <link rel="shortcut icon" href="~/img/favicon.png" type="image/x-icon">
+    <link href="~/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="~/css/font-awesome.min.css" rel="stylesheet" />
+    <link href="~/css/themify-icons.css" rel="stylesheet" />
+    <link href="~/css/magnific-popup.css" rel="stylesheet" />
+    <link href="~/css/owl.carousel.min.css" rel="stylesheet" />
+    <link href="~/css/owl.theme.default.min.css" rel="stylesheet" />
+    <link href="~/css/animate.css" rel="stylesheet" />
+    <link href="~/css/bootsnav.css" rel="stylesheet" />
+    <link href="~/style.css" rel="stylesheet">
+    <link href="~/css/floating-wpp.css" rel="stylesheet" />
+    <link href="~/css/responsive.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="~/TNH_Web.styles.css" asp-append-version="true" />
+</head>
+
+<body>
+    <div id="myButton"></div>
+    <div class="top-bar-area bg-dark one-line text-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 col-sm-5 address-info">
+                    <div class="info box">
+                        <ul>
+                            <li>
+                                <a href="~/aboutus" style="font-size: 20px;"> <b>Tavargeri Nursing Home Pvt Ltd</b></a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-md-8 col-sm-7 link text-right text-light1">
+
+                    <span style="display:inline-block; margin-right: 15px;">
+                        <a href="#"><i class="ti-headphone-alt"></i> 9110608216</a>
+                    </span>
+
+                    <div class="header-social" style="display:inline-block;">
+                        <ul style="margin: 0; padding: 0; list-style: none;">
+                            <li style="display: inline-block; margin-left: 10px;">
+                                <a href="https://www.facebook.com/Tavargerinursinghome/" target="_blank"
+                                    style="color: #fff;">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                            </li>
+                            <li style="display: inline-block; margin-left: 10px;">
+                                <a href="https://x.com/Tavargeri_NH" target="_blank" style="color: #fff;">
+                                    <i class="fa-brands fa-x-twitter"></i>
+                                </a>
+                            </li>
+                            <li style="display: inline-block; margin-left: 10px;">
+                                <a href="https://www.instagram.com/tavargeri_nursing_home/" target="_blank"
+                                    style="color: #fff;">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                            </li>
+                            <li style="display: inline-block; margin-left: 10px;">
+                                <a href="" target="_blank" style="color: #fff;">
+                                    <i class="fab fa-youtube"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <header id="home">
+        <nav class="navbar navbar-default navbar-sticky bootsnav menu-center">
+            <div class="container-fluid" style="padding-left: 30px; padding-right: 30px;">
+                <div class="row">
+                    <div class="top-search">
+                        <div class="input-group">
+                            <form action="~/search" method="post"><input type="text" name="searchValue"
+                                    class="form-control" placeholder="Search"><button type="submit"><i
+                                        class="fas fa-search"></i></button></form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container-fluid" style="padding-left: 50px; padding-right: 50px;">
+                <div class="attr-nav">
+                    <ul>
+                        <li class="search">
+                            <a href="#"><i class="fa fa-search"></i></a>
+                        </li>
+                        <li class="quote-btn">
+                            <a href="~/appointment"> Book Appointment</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="navbar-header">
+                    <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar-menu"><i
+                            class="fa fa-bars"></i></button>
+                    <a class="navbar-brand" href="~/"><img src="~/img/logo.jpeg" class="logo"
+                            style="max-height: 70px; width: 70px;" alt="TNH - the complete Gynaecologist"></a>
+                </div>
+
+                <div class="collapse navbar-collapse" id="navbar-menu">
+                    <ul class="nav navbar-nav navbar-center" data-in="#" data-out="#">
+                        <li class="dropdown">
+                            <a href="~/womens-health" class="dropdown-toggle" data-toggle="dropdown">Women's Health</a>
+                            <ul class="dropdown-menu">
+                                <li class="dropdown">
+                                    <a href="~/womens-health/pregnancy-care-delivery" class="dropdown-toggle"
+                                        data-toggle="dropdown" title="Pregnancy Care & Delivery">
+                                        Pregnancy Care & Delivery
+                                    </a>
+                                    <ul class="dropdown-menu">
+                                        <li><a href="~/womens-health/pregnancy-care-delivery#prenatal-checkups"
+                                                title="Regular Prenatal checkups">Regular Prenatal checkups</a></li>
+                                        <li><a href="~/womens-health/pregnancy-care-delivery#high-risk"
+                                                title="High Risk Pregnancy Management">High Risk Pregnancy
+                                                Management</a></li>
+                                        <li><a href="~/womens-health/pregnancy-care-delivery#labour-analgesia"
+                                                title="Painless Labour “LABOUR ANALGESIA”">Painless Labour “LABOUR
+                                                ANALGESIA”</a></li>
+                                        <li><a href="~/womens-health/pregnancy-care-delivery#comprehensive-care"
+                                                title="Comprehensive Pregnancy Care">Comprehensive Pregnancy Care</a>
+                                        </li>
+                                        <li><a href="~/womens-health/pregnancy-care-delivery#pre-eclampsia"
+                                                title="Pre-Eclampsia management">Pre-Eclampsia management</a></li>
+                                        <li><a href="~/womens-health/pregnancy-care-delivery#cervical-encerclage"
+                                                title="Cervical Encerclage for cervical Incompetence">Cervical
+                                                Encerclage for cervical Incompetence</a></li>
+                                        <li><a href="~/womens-health/pregnancy-care-delivery#bad-obstetrics-history"
+                                                title="Bad obstetrics history">Bad obstetrics history</a></li>
+                                        <li><a href="~/womens-health/pregnancy-care-delivery#repeated-loss"
+                                                title="Repeated pregnancy loss">Repeated pregnancy loss</a></li>
+                                        <li><a href="~/womens-health/pregnancy-care-delivery#physiotherapy"
+                                                title="Antenatal and Postnatal Physiotherapy">Antenatal and Postnatal
+                                                Physiotherapy</a></li>
+                                        <li><a href="~/womens-health/pregnancy-care-delivery#safe-delivery"
+                                                title="Safe Normal and Assisted vacuum delivery">Safe Normal and
+                                                Assisted vacuum delivery</a></li>
+                                        <li><a href="~/womens-health/pregnancy-care-delivery#cesarean-delivery"
+                                                title="Safe cesarean Delivery">Safe cesarean Delivery</a></li>
+                                        <li><a href="~/womens-health/pregnancy-care-delivery#postnatal-care"
+                                                title="Postnatal care">Postnatal care</a></li>
+                                        <li><a href="~/womens-health/pregnancy-care-delivery#lactation-assistance"
+                                                title="Breast feeding and Lactation assistance">Breast feeding and
+                                                Lactation assistance</a></li>
+                                    </ul>
+                                </li>
+
+                                <li class="dropdown">
+                                    <a href="~/womens-health/Gynecology" class="dropdown-toggle" data-toggle="dropdown"
+                                        title="Gynaecology">
+                                        Gynaecology
+                                    </a>
+                                    <ul class="dropdown-menu">
+                                        <li><a href="~/womens-health/Gynecology#fibroids"
+                                                title="Fibroids and its complications">Fibroids and its
+                                                complications</a></li>
+                                        <li><a href="~/womens-health/Gynecology#menstrual-disorders"
+                                                title="Menstrual Disorders">Menstrual Disorders</a></li>
+                                        <li><a href="~/womens-health/Gynecology#pco" title="PCO">PCO</a></li>
+                                        <li><a href="~/womens-health/Gynecology#endometriosis"
+                                                title="Endometriosis">Endometriosis</a></li>
+                                        <li><a href="~/womens-health/Gynecology#adenomyosis"
+                                                title="Adenomyosis">Adenomyosis</a></li>
+                                        <li><a href="~/womens-health/Gynecology#pid"
+                                                title="Pelvic Inflammatory Disease">Pelvic Inflammatory Disease</a></li>
+                                        <li><a href="~/womens-health/Gynecology#uterine-prolapse"
+                                                title="Uterine Prolapse">Uterine Prolapse</a></li>
+                                        <li><a href="~/womens-health/Gynecology#menopause"
+                                                title="Menopause">Menopause</a></li>
+                                        <li><a href="~/womens-health/Gynecology#mid-life-crisis"
+                                                title="Mid Life Crisis">Mid Life Crisis</a></li>
+                                        <li><a href="~/womens-health/Gynecology#contraception"
+                                                title="Contraception">Contraception</a></li>
+                                        <li><a href="~/womens-health/Gynecology#screening"
+                                                title="Screening for Cervical and Breast malignancy">Screening for
+                                                Cervical and Breast malignancy</a></li>
+                                        <li><a href="~/womens-health/Gynecology#pap-smear" title="Pap Smear">Pap
+                                                Smear</a></li>
+                                        <li><a href="~/womens-health/Gynecology#pap-hpv" title="Pap Smear + HPV DNA">Pap
+                                                Smear + HPV DNA</a></li>
+                                        <li><a href="~/womens-health/Gynecology#vaginal-hysterectomy"
+                                                title="Vaginal Hysterectomy">Vaginal Hysterectomy</a></li>
+                                        <li><a href="~/womens-health/Gynecology#abdominal-hysterectomy"
+                                                title="Total Abdominal Hysterectomy">Total Abdominal Hysterectomy</a>
+                                        </li>
+                                        <li><a href="~/womens-health/Gynecology#laparoscopic-hysterectomy"
+                                                title="Laparoscopic Hysterectomy">Laparoscopic Hysterectomy</a></li>
+                                        <li><a href="~/womens-health/Gynecology#myomectomy"
+                                                title="Myomectomy">Myomectomy</a></li>
+                                        <li><a href="~/womens-health/Gynecology#cancer-surgeries"
+                                                title="Endometrial/ Ovarian Cancer/ Cervical Cancer surgeries and its management">Endometrial/
+                                                Ovarian Cancer/ Cervical Cancer surgeries and its management</a></li>
+                                        <li><a href="~/womens-health/Gynecology#breast-cancer-surgeries"
+                                                title="Breast cancer surgeries">Breast cancer surgeries</a></li>
+                                    </ul>
+                                </li>
+
+                                <li class="dropdown">
+                                    <a href="~/womens-health/sustainable-menstrual-practices" class="dropdown-toggle"
+                                        data-toggle="dropdown" title="Sustainable Menstrual practices">
+                                        Sustainable Menstrual practices
+                                    </a>
+                                    <ul class="dropdown-menu">
+                                        <li><a href="~/womens-health/sustainable-menstrual-practices#menstrual-cups"
+                                                title="Menstrual Cups">Menstrual Cups</a></li>
+                                        <li><a href="~/womens-health/sustainable-menstrual-practices#mirena"
+                                                title="Mirena">Mirena</a></li>
+                                        <li><a href="~/womens-health/sustainable-menstrual-practices#emily"
+                                                title="Emily">Emily</a></li>
+                                        <li><a href="~/womens-health/sustainable-menstrual-practices#iud"
+                                                title="IUD">IUD</a></li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+                            <a href="~/fertility" class="dropdown-toggle" data-toggle="dropdown">Infertility/Fertility
+                                work up</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="~/Infertility/pre-conception-counselling"
+                                        title="Pre Conception counselling">Pre
+                                        Conception counselling </a></li>
+                                <li><a href="~/Infertility/MHD-evaluation-management"
+                                        title="Menstrual & Hormonal Disorder Evaluation / Management">Menstrual &
+                                        Hormonal Disorder Evaluation / Management</a></li>
+                                <li><a href="~/Infertility/fertility-workup"
+                                        title="Fertility Workup for Couple">Fertility Workup for Couple</a></li>
+                                <li><a href="~/Infertility/follicular-study" title="Follicular Study">Follicular
+                                        Study</a></li>
+                                <li><a href="~/Infertility/intra-uterine-insemination-iui" title="IUI lab services ">IUI
+                                        lab services </a></li>
+                                <li><a href="~/Infertility/sexual-health"
+                                        title="Sexual Health and Sexual Disorders Management">Sexual Health and Sexual
+                                        Disorders Management</a></li>
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+                            <a href="~/laparoscopy" class="dropdown-toggle" data-toggle="dropdown">Gynae Laparoscopy</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="~/gynaelaparoscopy/diagnostic-laparoscopy-surgery"
+                                        title="Diagnostic Hysterolaproscopy & Treatment">Diagnostic Hysterolaproscopy &
+                                        Treatment </a></li>
+                                <li><a href="~/gynaelaparoscopy/evaluation-of-infertility"
+                                        title="Evaluation of Infertility treatment">Evaluation of Infertility
+                                        treatment</a></li>
+                                <li><a href="~/gynaelaparoscopy/endometriosis"
+                                        title="Evaluation of Endometriosis and Treatment">Evaluation ofEndometriosis and
+                                        Treatment</a></li>
+                                <li><a href="~/gynaelaparoscopy/ovarian-cyst" title="Ovarian cyst">Ovarian cyst</a></li>
+                                <li><a href="~/gynaelaparoscopy/tubal-ligation" title="Tubal ligation">Tubal
+                                        ligation</a></li>
+                                <li><a href="~/gynaelaparoscopy/total-laparoscopic-hysterectomy"
+                                        title="Hysterectomy">Hysterectomy</a></li>
+                                <li><a href="~/gynaelaparoscopy/ectopic-pregnancy" title="Ectopic Pregnancy">Ectopic
+                                        Pregnancy</a></li>
+                                <li><a href="~/gynaelaparoscopy/fibroid-uterus" title="Uterine fibroid">Uterine
+                                        fibroid</a></li>
+                                <li><a href="~/gynaelaparoscopy/adnexal-mass" title="Adnexal Mass">Adnexal Mass</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="dropdown">
+                            <a href="~/ultrasound-scanning" class="dropdown-toggle" data-toggle="dropdown">Ultrasound
+                                Scanning</a>
+                            <ul class="dropdown-menu">
+
+                                <li class="dropdown-submenu">
+                                    <a href="~/Ultrasound/obstretric" class="dropdown-toggle" data-toggle="dropdown"
+                                        title="Obstetric Ultrasound">
+                                        Obstetric Ultrasound
+                                    </a>
+                                    <ul class="dropdown-menu">
+                                        <li><a href="~/Ultrasound/obstretric#dating"
+                                                title="Dating scan/ viability scan">Dating scan/ viability scan</a></li>
+                                        <li><a href="~/Ultrasound/obstretric#first-trimester"
+                                                title="First trimester screening">First trimester screening - Nuchal
+                                                Translucency / Nasal Bone scan with Double Marker and Pre-Eclampsia
+                                                screening</a></li>
+                                        <li><a href="~/Ultrasound/obstretric#genetic-sonogram"
+                                                title="3D/4D Genetic Sonogram">3D/4D Genetic Sonogram</a></li>
+                                        <li><a href="~/Ultrasound/obstretric#anomaly-scan"
+                                                title="TIFFA/MTAS/Anomaly scan">TIFFA/MTAS/Anomaly scan</a></li>
+                                        <li><a href="~/Ultrasound/obstretric#fetal-echo"
+                                                title="Fetal Echocardiography">Fetal Echocardiography</a></li>
+                                        <li><a href="~/Ultrasound/obstretric#neurosonogram"
+                                                title="Neurosonogram">Neurosonogram</a></li>
+                                        <li><a href="~/Ultrasound/obstretric#growth-scan" title="Growth Scan">Growth
+                                                Scan</a></li>
+                                        <li><a href="~/Ultrasound/obstretric#fetal-doppler" title="Fetal Doppler">Fetal
+                                                Doppler</a></li>
+                                        <li><a href="~/Ultrasound/obstretric#rh-negative"
+                                                title="Rh Negative pregnancy monitoring">Rh Negative pregnancy
+                                                monitoring</a></li>
+                                        <li><a href="~/Ultrasound/obstretric#twin-pregnancy"
+                                                title="Twin Pregnancy scans">Twin Pregnancy scans</a></li>
+                                        <li><a href="~/Ultrasound/obstretric#high-risk"
+                                                title="High Risk pregnancies monitoring">High Risk pregnancies
+                                                monitoring</a></li>
+                                        <li><a href="~/Ultrasound/obstretric#fetal-3d" title="Fetal 3D Scans">Fetal 3D
+                                                Scans</a></li>
+                                        <li><a href="~/Ultrasound/obstretric#genetic-counselling"
+                                                title="Genetic Counselling">Genetic Counselling</a></li>
+                                        <li><a href="~/Ultrasound/obstretric#noninvasive"
+                                                title="Noninvasive prenatal screening /Aneuploidy screening">Noninvasive
+                                                prenatal screening /Aneuploidy screening</a></li>
+                                    </ul>
+                                </li>
+
+                                <li class="dropdown-submenu">
+                                    <a href="~/Ultrasound/gynae-ultrasound" class="dropdown-toggle"
+                                        data-toggle="dropdown" title="Gynaecology Ultrasound">
+                                        Gynaecology Ultrasound
+                                    </a>
+                                    <ul class="dropdown-menu">
+                                        <li><a href="~/Ultrasound/gynae-ultrasound#pelvis" title="Pelvis Scan">Pelvis
+                                                Scan</a></li>
+                                        <li><a href="~/Ultrasound/gynae-ultrasound#uterus-3d"
+                                                title="Uterus 3D Scan">Uterus 3D Scan</a></li>
+                                        <li><a href="~/Ultrasound/gynae-ultrasound#follicular"
+                                                title="Follicular Study">Follicular Study</a></li>
+                                    </ul>
+                                </li>
+
+                                <li class="dropdown-submenu">
+                                    <a href="~/Ultrasound/radiology" class="dropdown-toggle" data-toggle="dropdown"
+                                        title="Radiology Ultrasound">
+                                        Radiology Ultrasound
+                                    </a>
+                                    <ul class="dropdown-menu">
+                                        <li><a href="~/Ultrasound/radiology#abdomen-pelvis"
+                                                title="Abdomen and pelvis scans">Abdomen and pelvis scans</a></li>
+                                        <li><a href="~/Ultrasound/radiology#breast" title="Breast scan">Breast scan</a>
+                                        </li>
+                                        <li><a href="~/Ultrasound/radiology#thyroid" title="Thyroid scan">Thyroid
+                                                scan</a></li>
+                                        <li><a href="~/Ultrasound/radiology#doppler"
+                                                title="Limbs/carotid Doppler scan">Limbs/carotid Doppler scan</a></li>
+                                        <li><a href="~/Ultrasound/radiology#newborn" title="New born screening">New born
+                                                screening</a></li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+                            <a href="/doctors" class="dropdown-toggle" data-toggle="dropdown">
+                                Doctors
+                            </a>
+                            <ul class="dropdown-menu animated">
+                                <li class="dropdown">
+                                    <a href="#" class="dropdown-toggle" data-toggle="dropdown">Patron
+                                    </a>
+                                </li>
+                                <li class="dropdown">
+                                    <a href="#" class="dropdown-toggle" data-toggle="dropdown">Gynaecologist
+                                    </a>
+                                </li>
+                                <li class="dropdown">
+                                    <a href="#" class="dropdown-toggle" data-toggle="dropdown">Anaesthetist
+                                    </a>
+                                </li>
+                                <li class="dropdown">
+                                    <a href="#" class="dropdown-toggle" data-toggle="dropdown">Paediatrician
+                                    </a>
+                                </li>
+                                <li class="dropdown">
+                                    <a href="#" class="dropdown-toggle" data-toggle="dropdown">Radiologist
+                                    </a>
+                                </li>
+                                <li class="dropdown">
+                                    <a href="#" class="dropdown-toggle" data-toggle="dropdown">ENT
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    @RenderBody()
+    <div class="maps-area">
+        <div class="container-full">
+            <div class="row">
+                <div class="google-maps">
+                    @*<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.9520800967152!2d77.59215111482135!3d12.910801490895766!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0xf3d7c9ee06626749!2sUSHA%20SPECIALTY%20CLINIC%20(Fertility%20%26%20IVF%20Clinic)!5e0!3m2!1sen!2sin!4v1590416141643!5m2!1sen!2sin" width="100%" height="300" frameborder="0" style="border:0;" allowfullscreen="" aria-hidden="false" tabindex="0"></iframe>*@
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer class="bg-dark default-padding text-light">
+        <div class="container">
+            <div class="row">
+                <div class="equal-height col-md-4 col-sm-6 item">
+                    <div class="f-item contact">
+                        <h1>Tavargeri Nursing home pvt Ltd</h1>
+                        <ul>
+                            <li>
+                                <a href="https://maps.google.com/?q=Near+K+C+Park+Post+office,+Behind+R+N+Shetty+Stadium+Dharwad+-+580008"
+                                    target="_blank">
+                                    <span>
+                                        <i class="fa fa-map-marker"></i>
+                                        Near K C Park Post office, Behind R N Shetty Stadium Dharwad - 580008
+                                    </span>
+                                </a>
+                            </li>
+                            <li>
+                                <span><i class="fa fa-phone"></i> +91-9110608216</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="f-item about">
+                        <ul>
+                            <li>
+                                <a href="https://www.facebook.com/Tavargerinursinghome/" target="_blank"><i
+                                        class="fab fa-facebook-f"></i></a>
+                            </li>
+                            <li>
+                                <a href="https://x.com/Tavargeri_NH" target="_blank"><i
+                                        class="fa-brands fa-x-twitter"></i></a>
+                            </li>
+                            <li>
+                                <a href="https://www.instagram.com/tavargeri_nursing_home/" target="_blank"><i
+                                        class="fab fa-instagram"></i></a>
+                            </li>
+                            <li>
+                                <a href="" target="_blank"><i class="fab fa-youtube"></i></a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="equal-height col-md-3 col-sm-6 item">
+                    <div class="f-item link">
+                        <h4 class="widget-title">Services</h4>
+                        <ul>
+                            <li>
+                                <a href="" title="IVF Fertility Treatment in Bangalore">Infertility
+                                    Treatment</a>
+                            </li>
+                            <li>
+                                <a href="~/laparoscopy" title="Laparoscopy Treatment in Bangalore">Gynae Laparoscopy</a>
+                            </li>
+                            <li>
+                                <a href="~/paediatric-services"
+                                    title="Pregnancy Care, Fertility Clinic in Bangalore">Paediatric Services</a>
+                            </li>
+                            <li>
+                                <a href="~/ultrasound-scanning"
+                                    title="Pregnancy Care, Fertility Clinic in Bangalore">Ultrasound Scanning</a>
+                            </li>
+                            <li>
+                                <a href="~/womens-health" title="General Gynae, Fertility Clinic in Bangalore">Women
+                                    Health</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="equal-height col-md-2 col-sm-6 item">
+                    <div class="f-item link">
+                        <h4 class="widget-title">OTHER LINKS</h4>
+                        <ul>
+                            <li>
+                                <a href="~/aboutus">About TNH</a>
+                            </li>
+                            <li>
+                                <a href="~/faq">FAQ</a>
+                            </li>
+                            <li>
+                                <a href="~/disclaimer">Disclaimer</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="footer-bottom text-center">
+                    <div class="col-md-4">
+                        <p>&copy; @DateTime.Today.Year All right reserved. TNH</p>
+                    </div>
+                    <div class="col-md-8 text-right">
+                        <p>Developed and promoted by <a href="https://adamyacare.com" target="_blank">Adamya Care</a>
+                        </p>
+                    </div>
+                    <div class="clearfix"></div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="~/js/jquery-1.12.4.min.js"></script>
+    <script src="~/js/bootstrap.min.js"></script>
+    <script src="~/js/equal-height.min.js"></script>
+    <script src="~/js/jquery.appear.js"></script>
+    <script src="~/js/jquery.easing.min.js"></script>
+    <script src="~/js/jquery.magnific-popup.min.js"></script>
+    <script src="~/js/modernizr.custom.13711.js"></script>
+    <script src="~/js/owl.carousel.min.js"></script>
+    <script src="~/js/wow.min.js"></script>
+    <script src="~/js/progress-bar.min.js"></script>
+    <script src="~/js/isotope.pkgd.min.js"></script>
+    <script src="~/js/imagesloaded.pkgd.min.js"></script>
+    <script src="~/js/count-to.js"></script>
+    <script src="~/js/bootsnav.js"></script>
+    <script src="~/js/main.js"></script>
+
+    <script>
+        function ShowProfile() {
+            var panel = $('#dvProfile');
+            $(panel).toggle(1000);
+        }
+        function ShowF2FAppointment() {
+            var dvShow = $('#dvAppointment');
+            var dvHide = $('#dvOnlineAppointment');
+            $(dvShow).toggle(1000);
+        }
+        function ShowOnlineAppointment() {
+            var dvShow = $('#dvOnlineAppointment');
+            var dvHide = $('#dvAppointment');
+            $(dvShow).show(1000);
+            $(dvHide).hide(1000);
+        }
+    </script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+
+</html>

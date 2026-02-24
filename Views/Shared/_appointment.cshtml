@@ -1,0 +1,87 @@
+﻿@model TNH_Web.Models.AppointmentVM
+<div>
+    <h3>
+        <a href="#">Book your Appointment</a>
+    </h3>
+
+    <div class="alert alert-success">
+        <div style="padding:10px;">
+            @using (Html.BeginForm("Index", "Appointment", FormMethod.Post))
+            {
+                @Html.AntiForgeryToken()
+                @Html.ValidationSummary(true)
+
+                <div class="row">
+                    <div class="col-sm-12">
+                        <div class="form-group mb-10">
+                            @Html.TextBoxFor(m => m.Name, new { @class = "form-control", placeholder = "Full Name",
+                            maxlength = 100, required = "required" })
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+
+                <div class="col-sm-6">
+                    <div class="form-group mb-10">
+                        @Html.TextBoxFor(m => m.Email, new { @class = "form-control required", placeholder = "Email ID",
+                                                maxlength = 100, required = "required", type = "email" })
+                    </div>
+                </div>
+                <div class="col-sm-6">
+                    <div class="form-group mb-10">
+
+                        @Html.TextBoxFor(m => m.Phone, new { @class = "form-control required", placeholder = "Mobile                    No", minlength = 10, maxlength = 10, required = "required" })
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-sm-6">
+                    <div class="form-group mb-10">
+                        @Html.TextBoxFor(m => m.AppDate, new { @class = "form-control required date-picker", placeholder
+                                                = "Appoinment Date", required = "required" })
+                    </div>
+                </div>
+
+                <div class="col-sm-6">
+                    <div class="form-group mb-10">
+                        @Html.TextBoxFor(m => m.AppTime, new { @class = "form-control required time-picker", placeholder
+                                                = "Appoinment Time", required = "required" })
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-sm-12">
+
+                    <div class="form-group mb-10">
+                        @Html.TextAreaFor(m => m.Message, new { @class = "form-control required", placeholder = "Enter                        Message", rows = "5", required = "required" })
+                    </div>
+
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-sm-6">
+                    <div class="form-group mb-10">
+                        <img src="@Url.Action("Index", "Captcha")?t=@DateTime.Now.Ticks" alt="image" />
+                    </div>
+                </div>
+                <div class="col-sm-6">
+                    <div class="form-group mb-10">
+
+                        @Html.TextBoxFor(m => m.StrCaptcha, new { @class = "form-control required", placeholder = "Enter           Captcha", required = "required" })
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+
+                <div class="col-sm-12">
+                    <div class="form-group mb-0 mt-20  pull-right">
+                        <button type="submit" class="btn btn-primary">Submit <i class="fa fa-paper-plane"></i></button>
+                    </div>
+                </div>
+
+            </div>
+                        }
+
+        </div>
+    </div>
+</div>

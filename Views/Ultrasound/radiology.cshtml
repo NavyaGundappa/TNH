@@ -1,0 +1,109 @@
+@{
+    // Updating the ViewBag for SEO to reflect the new content
+    ViewBag.Title = "General Radiology Ultrasound and Diagnostic Scans at TNH";
+    // Updating the description
+    ViewBag.Description = "TNH offers a range of diagnostic ultrasounds including Abdomen & Pelvis Scans, Breast Scans,    Thyroid Scans, Vascular Doppler studies, and Newborn Screening.";
+    // Updating keywords
+    ViewBag.Keyword = "Radiology Ultrasound, Abdomen Scan, Pelvis Scan, Breast Scan, Thyroid Scan, Carotid Doppler, Newborn Screening";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="breadcrumb-area shadow dark bg-fixed text-center text-light"
+    style="background-image: url(../../images/header/ultrasound/radiology.png);">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12 col-md-12">
+                <h1>TNH Cares For You </h1>
+                <ul class="breadcrumb">
+                    <li><a href="~/" title="Fertility 
+Doctor in Bangalore"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="~/womens-health" title="ultrasound scanning">Ultrasound Scanning</a></li>
+                    <li class="active">Radiology Ultrasound</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="blog-area single full-blog right-sidebar full-blog 
+default-padding">
+    <div class="container">
+        <div class="row">
+            <div class="blog-items">
+                <div class="blog-content col-md-8">
+                    <div class="item">
+                        <div class="title">
+
+                            <h1>
+                                <a href="#" title="General Radiology Ultrasound">General
+                                    Radiology Ultrasound</a>
+                            </h1>
+
+                        </div>
+                        <div class="info">
+
+                            <h4>Abdomen and Pelvis Scans</h4>
+                            <p>
+                                Abdomen and Pelvis scans use high-frequency sound waves to create images of the
+                                organs within the abdominal and pelvic cavities. The abdominal scan assesses the
+                                liver, gallbladder, pancreas, spleen, and kidneys. The pelvis scan examines the
+                                bladder, and in men, the prostate, while in women, it focuses on the uterus and
+                                ovaries. These scans are critical for diagnosing pain, identifying masses, or
+                                checking for organ damage.
+                            </p>
+
+                            <h4>Breast Scan (Breast Ultrasound)</h4>
+                            <p>
+                                A Breast Scan, or breast ultrasound, uses sound waves to produce detailed images of
+                                the internal structures of the breast. It is commonly used as a follow-up to an
+                                abnormal mammogram or to evaluate specific symptoms like lumps, pain, or nipple
+                                discharge. It is particularly useful for distinguishing between fluid-filled cysts
+                                and solid masses.
+
+                                [Image of a breast ultrasound]
+
+                            </p>
+
+                            <h4>Thyroid Scan (Thyroid Ultrasound)</h4>
+                            <p>
+                                The Thyroid Scan is used to visualize the thyroid gland and the surrounding neck
+                                structures. It helps evaluate the size and shape of the thyroid and identify,
+                                characterize, and measure nodules (lumps). This scan is essential for monitoring
+                                conditions such as thyroid disease, goiters, and guiding fine-needle aspiration
+                                biopsies.
+                            </p>
+
+                            <h4>Limbs/Carotid Doppler Scan</h4>
+                            <p>
+                                Doppler ultrasound uses sound waves to measure the flow of blood through arteries
+                                and veins. A **Limbs Doppler** assesses blood flow in the arms or legs, often to
+                                check for deep vein thrombosis (DVT) or peripheral arterial disease. A **Carotid
+                                Doppler** specifically examines the carotid arteries in the neck to detect blockages
+                                or narrowing that could increase the risk of stroke.
+                            </p>
+
+                            <h4>Newborn Screening (Newborn Ultrasound)</h4>
+                            <p>
+                                Newborn Screening, using ultrasound, is a non-invasive way to check for potential
+                                developmental or structural issues in newborns. Common screens include the **Hip
+                                Ultrasound** to check for developmental dysplasia of the hip (DDH), and sometimes a
+                                **Cranial Ultrasound** to assess the brain, especially in premature babies. Early
+                                detection through these scans allows for prompt and effective treatment.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+                <div class="sidebar col-md-4">
+                    <aside>
+                        @{
+
+                            Html.RenderPartial("~/Views/shared/_sideBar.cshtml");
+                        }
+                    </aside>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

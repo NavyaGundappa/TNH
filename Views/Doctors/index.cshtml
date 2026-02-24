@@ -1,0 +1,894 @@
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    ViewBag.Title = "Our Medical Team | Expert Doctors at TNH";
+}
+
+<div class="breadcrumb-area shadow dark bg-fixed text-center text-light"
+    style="background-image: url(../../images/header/doctor-hero.png);">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12 col-md-12">
+                <h1>Meet Our Experts</h1>
+                <ul class="breadcrumb">
+                    <li><a href="~/"><i class="fas fa-home"></i> Home</a></li>
+                    <li class="active">Doctors</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="doctor-list-area default-padding">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12">
+                <!-- Department Filter Buttons -->
+                <div class="mix-item-menu text-center mb-50">
+                    <button class="active btn btn-theme border btn-sm" data-filter="*">All Doctors</button>
+                    <button class="btn btn-theme border btn-sm" data-filter=".obgyn">Obstetrics & Gynaecology</button>
+                    <button class="btn btn-theme border btn-sm" data-filter=".anesthesia">Anesthesia</button>
+                    <button class="btn btn-theme border btn-sm" data-filter=".fetal-radiology">Fetal Medicine & Radiology</button>
+                    <button class="btn btn-theme border btn-sm" data-filter=".pediatrics">Pediatrics</button>
+                    <button class="btn btn-theme border btn-sm" data-filter=".unready-consultants">Unready Consultants & Patrons</button>
+                    <button class="btn btn-theme border btn-sm" data-filter=".other-specialists">Other Specialists</button>
+                </div>
+
+                <!-- Doctors Grid -->
+                <div class="row doctor-items grid">
+                    <!-- Obstetrics & Gynaecology Department -->
+                    <div class="col-md-4 col-sm-6 grid-item obgyn">
+                        <div class="doctor-single-item">
+                            <div class="thumb">
+                                <img src="~/img/doctors/Doctors-Gynae/Dr.Santosh Kulkarni.png"
+                                    alt="Dr. Santosh Kulkarni">
+                                <div class="overlay">
+                                    <a href="@Url.Action("Details", "Doctors", new { id = "santosh" })" class="btn btn-light btn-sm">View Profile</a>
+                                </div>
+                            </div>
+                            <div class="info">
+                                <span class="dept badge bg-success">Obstetrics & Gynaecology</span>
+                                <h4>Dr. Santosh Kulkarni</h4>
+                                <p class="qualification">DGO, DNB</p>
+                                <div class="contact">
+                                    <a href="~/appointment" class="btn-simple"><i class="fas fa-calendar-check"></i>
+                                        Book Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 col-sm-6 grid-item obgyn">
+                        <div class="doctor-single-item">
+                            <div class="thumb">
+                                <img src="~/img/doctors/Doctors-Gynae/Dr. Bharati Korlhalli..png"
+                                    alt="Dr. Bharati Korlhalli">
+                                <div class="overlay">
+                                    <a href="@Url.Action("Details", "Doctors", new { id = "bharati" })" class="btn btn-light btn-sm">View Profile</a>
+                                </div>
+                            </div>
+                            <div class="info">
+                                <span class="dept badge bg-success">Obstetrics & Gynaecology</span>
+                                <h4>Dr. Bharati Korlhalli - Director, Consulting Gynaecologist</h4>
+                                <p class="qualification">DGO, DHA</p>
+                                <div class="contact">
+                                    <a href="~/appointment" class="btn-simple"><i class="fas fa-calendar-check"></i>
+                                        Book Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 col-sm-6 grid-item obgyn">
+                        <div class="doctor-single-item">
+                            <div class="thumb">
+                                <img src="~/img/doctors/Doctors-Gynae/Dr.Shridhar Pujar.png" alt="Dr. Shridhar Pujar">
+                                <div class="overlay">
+                                    <a href="@Url.Action("Details", "Doctors", new { id = "shridhar" })" class="btn btn-light btn-sm">View Profile</a>
+                                </div>
+                            </div>
+                            <div class="info">
+                                <span class="dept badge bg-success">Obstetrics & Gynaecology</span>
+                                <h4>Dr. Shridhar Pujar - Gynaecologist</h4>
+                                <p class="qualification">MD</p>
+                                <div class="contact">
+                                    <a href="~/appointment" class="btn-simple"><i class="fas fa-calendar-check"></i>
+                                        Book Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 col-sm-6 grid-item obgyn">
+                        <div class="doctor-single-item">
+                            <div class="thumb">
+                                <img src="~/img/doctors/Doctors-Gynae/Dr. Aishwarya Hunashyal.png"
+                                    alt="Dr. Aishwarya Hunashyal">
+                                <div class="overlay">
+                                    <a href="@Url.Action("Details", "Doctors", new { id = "aishwarya" })" class="btn btn-light btn-sm">View Profile</a>
+                                </div>
+                            </div>
+                            <div class="info">
+                                <span class="dept badge bg-success">Obstetrics & Gynaecology</span>
+                                <h4>Dr. Aishwarya Hunshyal - Consulting Gynaecologist</h4>
+                                <p class="qualification">MBBS, MS, DNB</p>
+                                <div class="contact">
+                                    <a href="~/appointment" class="btn-simple"><i class="fas fa-calendar-check"></i>
+                                        Book Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Anesthesia Department -->
+                    <div class="col-md-4 col-sm-6 grid-item anesthesia">
+                        <div class="doctor-single-item">
+                            <div class="thumb">
+                                <img src="~/img/doctors/Anesthesia/Dr. Sudhindra T Kalkeri (Anesth).png"
+                                    alt="Dr. Sudhindra T Kalkeri">
+                                <div class="overlay">
+                                    <a href="@Url.Action("Details", "Doctors", new { id = "sudhindra" })" class="btn btn-light btn-sm">View Profile</a>
+                                </div>
+                            </div>
+                            <div class="info">
+                                <span class="dept badge bg-primary">Anesthesia</span>
+                                <h4>Dr. Sudhindra T Kalkeri</h4>
+                                <p class="qualification">MD, DA - Anaesthesiologist</p>
+                                <div class="contact">
+                                    <a href="~/appointment" class="btn-simple"><i class="fas fa-calendar-check"></i>
+                                        Book Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 col-sm-6 grid-item anesthesia">
+                        <div class="doctor-single-item">
+                            <div class="thumb">
+                                <img src="~/img/doctors/Anesthesia/Dr.Omkar Patil(Anesth).png" alt="Dr. Omkar Patil">
+                                <div class="overlay">
+                                    <a href="@Url.Action("Details", "Doctors", new { id = "omkar" })" class="btn btn-light btn-sm">View Profile</a>
+                                </div>
+                            </div>
+                            <div class="info">
+                                <span class="dept badge bg-primary">Anesthesia & Critical Care
+                                </span>
+                                <h4>Dr. Omkar Patil</h4>
+                                <p class="qualification">MBBS, MD, DNB, Anesthesiology - Anesthesia & Critical Care</p>
+                                <div class="contact">
+                                    <a href="~/appointment" class="btn-simple"><i class="fas fa-calendar-check"></i>
+                                        Book Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 col-sm-6 grid-item anesthesia">
+                        <div class="doctor-single-item">
+                            <div class="thumb">
+                                <img src="~/img/doctors/Anesthesia/Dr.Shivakumar Kumbar(Anesth).png" alt="Dr. Shivakumar Kumbar">
+                                <div class="overlay">
+                                    <a href="@Url.Action("Details", "Doctors", new { id = "shivakumar" })" class="btn btn-light btn-sm">View Profile</a>
+                                </div>
+                            </div>
+                            <div class="info">
+                                <span class="dept badge bg-primary">Anesthesia</span>
+                                <h4>Dr. Shivakumar Kumbar</h4>
+                                <p class="qualification">MBBS, DA, LLM - Anaesthesiologist</p>
+                                <div class="contact">
+                                    <a href="~/appointment" class="btn-simple"><i class="fas fa-calendar-check"></i>
+                                        Book Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Fetal Medicine & Radiology Department -->
+                    <div class="col-md-4 col-sm-6 grid-item fetal-radiology">
+                        <div class="doctor-single-item">
+                            <div class="thumb">
+                                <img src="~/img/doctors/USG/Dr.Varsha Kirasur.JPG" alt="Dr. Varsha Kirasur">
+                                <div class="overlay">
+                                    <a href="@Url.Action("Details", "Doctors", new { id = "varsha" })" class="btn btn-light btn-sm">View Profile</a>
+                                </div>
+                            </div>
+                            <div class="info">
+                                <span class="dept badge" style="background-color: #6f42c1;">Fetal Medicine</span>
+                                <h4>Dr. Varsha Kirasur</h4>
+                                <p class="qualification">MS (Obstetrics & Gynaecology)</p>
+                                <div class="contact">
+                                    <a href="~/appointment" class="btn-simple"><i class="fas fa-calendar-check"></i>
+                                        Book Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 col-sm-6 grid-item fetal-radiology">
+                        <div class="doctor-single-item">
+                            <div class="thumb">
+                                <img src="~/img/doctors/USG/Dr. Gururaj Bangari.jpeg" alt="Dr. Gururaj Bangari">
+                                <div class="overlay">
+                                    <a href="@Url.Action("Details", "Doctors", new { id = "gururaj" })" class="btn btn-light btn-sm">View Profile</a>
+                                </div>
+                            </div>
+                            <div class="info">
+                                <span class="dept badge" style="background-color: #6f42c1;">Radiology</span>
+                                <h4>Dr. Gururaj Bangari</h4>
+                                <p class="qualification">DNB Radiology</p>
+                                <div class="contact">
+                                    <a href="~/appointment" class="btn-simple"><i class="fas fa-calendar-check"></i>
+                                        Book Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pediatrics Department -->
+                    <div class="col-md-4 col-sm-6 grid-item pediatrics">
+                        <div class="doctor-single-item">
+                            <div class="thumb">
+                                <img src="~/img/doctors/Paed/Dr. Shrikant Pai (Paed).png" alt="Dr. Shrikant Pai">
+                                <div class="overlay">
+                                    <button class="btn btn-light btn-sm view-profile-btn" data-doctor="shrikant">View
+                                        Profile</button>
+                                </div>
+                            </div>
+                            <div class="info">
+                                <span class="dept badge bg-warning">Pediatrics</span>
+                                <h4>Dr. Shrikant Pai</h4>
+                                <p class="qualification">MD, DCH, DNB(Ped)</p>
+                                <div class="contact">
+                                    <a href="~/appointment" class="btn-simple"><i class="fas fa-calendar-check"></i>
+                                        Book Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 col-sm-6 grid-item pediatrics">
+                        <div class="doctor-single-item">
+                            <div class="thumb">
+                                <img src="~/img/doctors/Paed/Dr. Gopalkrishna Shanbhag (Paed).png"
+                                    alt="Dr. Gopalkrishna Shanbhag">
+                                <div class="overlay">
+                                    <a href="@Url.Action("Details", "Doctors", new { id = "gopalkrishna" })" class="btn btn-light btn-sm">View Profile</a>
+                                </div>
+                            </div>
+                            <div class="info">
+                                <span class="dept badge bg-warning">Pediatrics</span>
+                                <h4>Dr. Gopalkrishna Shanbhag</h4>
+                                <p class="qualification">MBBS, MD, DNB(Ped)</p>
+                                <div class="contact">
+                                    <a href="~/appointment" class="btn-simple"><i class="fas fa-calendar-check"></i>
+                                        Book Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 col-sm-6 grid-item pediatrics">
+                        <div class="doctor-single-item">
+                            <div class="thumb">
+                                <img src="~/img/doctors/Paed/Dr. Rahul Malhotra(Paed).png" alt="Dr. Rahul Malhotra">
+                                <div class="overlay">
+                                    <button class="btn btn-light btn-sm view-profile-btn" data-doctor="rahul">View
+                                        Profile</button>
+                                </div>
+                            </div>
+                            <div class="info">
+                                <span class="dept badge bg-warning">Pediatrics</span>
+                                <h4>Dr. Rahul Malhotra</h4>
+                                <p class="qualification">MBBS, DCH</p>
+                                <div class="contact">
+                                    <a href="~/appointment" class="btn-simple"><i class="fas fa-calendar-check"></i>
+                                        Book Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Unready Consultants & Patrons -->
+                    <div class="col-md-4 col-sm-6 grid-item unready-consultants">
+                        <div class="doctor-single-item">
+                            <div class="thumb">
+                                <img src="~/img/doctors/Patrons/Dr. M N Tavargeri.png" alt="Dr. Madan Mohan Tavargeri">
+                                <div class="overlay">
+                                    <a href="@Url.Action("Details", "Doctors", new { id = "madan" })" class="btn btn-light btn-sm">View Profile</a>
+                                </div>
+                            </div>
+                            <div class="info">
+                                <span class="dept badge bg-secondary">Patron</span>
+                                <h4>Dr. Madan Mohan Tavargeri</h4>
+                                <p class="qualification">Senior Consultant</p>
+                                <div class="contact">
+                                    <a href="~/appointment" class="btn-simple"><i class="fas fa-calendar-check"></i>
+                                        Book Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 col-sm-6 grid-item unready-consultants">
+                        <div class="doctor-single-item">
+                            <div class="thumb">
+                                <img src="~/img/doctors/Patrons/Dr. K M Tavargeri.png" alt="Dr. Kumud Tavargeri">
+                                <div class="overlay">
+                                    <button class="btn btn-light btn-sm view-profile-btn" data-doctor="kumud">View
+                                        Profile</button>
+                                </div>
+                            </div>
+                            <div class="info">
+                                <span class="dept badge bg-secondary">Patron</span>
+                                <h4>Dr. Kumud Tavargeri</h4>
+                                <p class="qualification">Senior Consultant</p>
+                                <div class="contact">
+                                    <a href="~/appointment" class="btn-simple"><i class="fas fa-calendar-check"></i>
+                                        Book Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 col-sm-6 grid-item unready-consultants">
+                        <div class="doctor-single-item">
+                            <div class="thumb">
+                                <img src="~/img/doctors/Patrons/Dr. I V Tavargeri.jpg" alt="Dr. Indumati Tavargeri">
+                                <div class="overlay">
+                                    <a href="@Url.Action("Details", "Doctors", new { id = "indumati" })" class="btn btn-light btn-sm">View Profile</a>
+                                </div>
+                            </div>
+                            <div class="info">
+                                <span class="dept badge bg-secondary">Patron</span>
+                                <h4>Dr. Indumati Tavargeri</h4>
+                                <p class="qualification">Senior Consultant</p>
+                                <div class="contact">
+                                    <a href="~/appointment" class="btn-simple"><i class="fas fa-calendar-check"></i>
+                                        Book Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 col-sm-6 grid-item unready-consultants">
+                        <div class="doctor-single-item">
+                            <div class="thumb">
+                                <img src="~/img/doctors/Hon/Dr. Sanjeev Kulkarni (Hon.).png" alt="Dr. Sanjeev Kulkarni">
+                                <div class="overlay">
+                                    <a href="@Url.Action("Details", "Doctors", new { id = "sanjeev" })" class="btn btn-light btn-sm">View Profile</a>
+                                </div>
+                            </div>
+                            <div class="info">
+                                <span class="dept badge bg-secondary">Consultant</span>
+                                <h4>Dr. Sanjeev Kulkarni</h4>
+                                <p class="qualification">DGO, DNB</p>
+                                <div class="contact">
+                                    <a href="~/appointment" class="btn-simple"><i class="fas fa-calendar-check"></i>
+                                        Book Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 col-sm-6 grid-item unready-consultants">
+                        <div class="doctor-single-item">
+                            <div class="thumb">
+                                <img src="~/img/doctors/Hon/Dr. Ravindra Joshi (Paed).png" alt="Dr. Ravindra Joshi">
+                                <div class="overlay">
+                                    <button class="btn btn-light btn-sm view-profile-btn" data-doctor="ravindra">View
+                                        Profile</button>
+                                </div>
+                            </div>
+                            <div class="info">
+                                <span class="dept badge bg-secondary">Pediatrics Consultant</span>
+                                <h4>Dr. Ravindra Joshi</h4>
+                                <p class="qualification">MBBS, DCH(BOM) MD, DNB(PAED)</p>
+                                <div class="contact">
+                                    <a href="~/appointment" class="btn-simple"><i class="fas fa-calendar-check"></i>
+                                        Book Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Duty Doctors (Kept in unready-consultants as per existing structure) -->
+                    <div class="col-md-4 col-sm-6 grid-item unready-consultants">
+                        <div class="doctor-single-item">
+                            <div class="thumb">
+                                <img src="~/img/doctors/Doctors-Gynae/Dr.Minaz (Duty Doctor).png"
+                                    alt="Dr. Minaz Peshmam">
+                                <div class="overlay">
+                                    <a href="@Url.Action("Details", "Doctors", new { id = "minaz" })" class="btn btn-light btn-sm">View Profile</a>
+                                </div>
+                            </div>
+                            <div class="info">
+                                <span class="dept badge bg-secondary">Duty Doctor</span>
+                                <h4>Dr. Minaz Peshmam</h4>
+                                <p class="qualification">Duty Doctor</p>
+                                <div class="contact">
+                                    <a href="~/appointment" class="btn-simple"><i class="fas fa-calendar-check"></i>
+                                        Book Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 col-sm-6 grid-item unready-consultants">
+                        <div class="doctor-single-item">
+                            <div class="thumb">
+                                <img src="~/img/doctors/Doctors-Gynae/Dr.Muskan (Duty Doctor).png" alt="Dr. Muskan">
+                                <div class="overlay">
+                                    <button class="btn btn-light btn-sm view-profile-btn" data-doctor="muskan">View
+                                        Profile</button>
+                                </div>
+                            </div>
+                            <div class="info">
+                                <span class="dept badge bg-secondary">Duty Doctor</span>
+                                <h4>Dr. Muskan</h4>
+                                <p class="qualification">Duty Doctor</p>
+                                <div class="contact">
+                                    <a href="~/appointment" class="btn-simple"><i class="fas fa-calendar-check"></i>
+                                        Book Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Other Specialists Department -->
+                    <div class="col-md-4 col-sm-6 grid-item other-specialists">
+                        <div class="doctor-single-item">
+                            <div class="thumb">
+                                <img src="~/img/doctors/ENT/Dr. Akash Grapurohit(ENT).png" alt="Dr. Akash Grampurohit">
+                                <div class="overlay">
+                                    <a href="@Url.Action("Details", "Doctors", new { id = "akash" })" class="btn btn-light btn-sm">View Profile</a>
+                                </div>
+                            </div>
+                            <div class="info">
+                                <span class="dept badge bg-info">ENT Specialist</span>
+                                <h4>Dr. Akash Grampurohit</h4>
+                                <p class="qualification">MBBS, MS (ENT), Fellowship in Rhinology</p>
+                                <div class="contact">
+                                    <a href="~/appointment" class="btn-simple"><i class="fas fa-calendar-check"></i>
+                                        Book Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 col-sm-6 grid-item other-specialists">
+                        <div class="doctor-single-item">
+                            <div class="thumb">
+                                <img src="~/img/doctors/ENT/Dr.Bhavna Narang.png" alt="Dr. Bhavna Narang">
+                                <div class="overlay">
+                                    <a href="@Url.Action("Details", "Doctors", new { id = "bhavna" })" class="btn btn-light btn-sm">View Profile</a>
+                                </div>
+                            </div>
+                            <div class="info">
+                                <span class="dept badge bg-info">ENT Specialist</span>
+                                <h4>Dr. Bhavna Narang</h4>
+                                <p class="qualification">MBBS, DLO, DNB(ENT)</p>
+                                <div class="contact">
+                                    <a href="~/appointment" class="btn-simple"><i class="fas fa-calendar-check"></i>
+                                        Book Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Doctor Profile Modal -->
+<div class="modal fade" id="doctorModal" tabindex="-1" aria-labelledby="doctorModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="doctorModalLabel">Doctor Profile</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="modal-doctor-img">
+                            <img id="modalDoctorImage" src="" alt="Doctor" class="img-fluid rounded">
+                        </div>
+                    </div>
+                    <div class="col-md-8">
+                        <h3 id="modalDoctorName" class="mb-3"></h3>
+                        <div id="modalDoctorDept" class="mb-3"></div>
+
+                        <div class="doctor-details">
+                            <h5 class="section-title">Qualifications</h5>
+                            <p id="modalDoctorQualification" class="mb-4"></p>
+
+                            <h5 class="section-title">Specialization</h5>
+                            <p id="modalDoctorSpecialization" class="mb-4"></p>
+
+                            <h5 class="section-title">Area of Interest</h5>
+                            <ul id="modalDoctorInterests" class="mb-4"></ul>
+
+                            <h5 class="section-title">Experience</h5>
+                            <p id="modalDoctorExperience" class="mb-4"></p>
+
+                            <h5 class="section-title">Languages Spoken</h5>
+                            <p id="modalDoctorLanguages" class="mb-4"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                <a href="~/appointment" class="btn btn-primary">Book Appointment</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    /* Department Navigation Styling */
+    .department-navigation-area {
+        border-bottom: 3px solid #007bff;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .department-card {
+        background: white;
+        padding: 20px 15px;
+        border-radius: 10px;
+        box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+        transition: all 0.3s ease;
+        border: 2px solid transparent;
+        height: 100%;
+    }
+
+    .department-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+        border-color: #007bff;
+        cursor: pointer;
+    }
+
+    .department-card.active {
+        border-color: #007bff;
+        background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    }
+
+    .dept-icon {
+        transition: transform 0.3s ease;
+    }
+
+    .department-card:hover .dept-icon {
+        transform: scale(1.1);
+    }
+
+    .department-card h5 {
+        font-size: 16px;
+        font-weight: 700;
+        margin-bottom: 5px;
+        color: #333;
+    }
+
+    .department-card p {
+        font-size: 13px;
+        margin-bottom: 10px;
+    }
+
+    .doctor-count {
+        position: absolute;
+        top: 10px;
+        right: 10px;
+        font-size: 12px;
+        padding: 3px 8px;
+    }
+
+    .cursor-pointer {
+        cursor: pointer;
+    }
+
+    /* Doctor Filter Styling */
+    .mix-item-menu {
+        margin-bottom: 40px;
+        padding: 15px 0;
+        border-bottom: 1px solid #eee;
+    }
+
+    .mix-item-menu button {
+        margin: 5px;
+        padding: 8px 20px;
+        transition: all 0.3s ease;
+    }
+
+    .mix-item-menu button.active {
+        background-color: #007bff;
+        color: white;
+        border-color: #007bff;
+    }
+
+    .mix-item-menu button:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Doctor Grid Layout - Equal Height Cards */
+    .doctor-items.grid {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .grid-item {
+        display: block;
+        transition: all 0.3s ease;
+        opacity: 1;
+        transform: scale(1);
+        margin-bottom: 30px;
+    }
+
+    .grid-item.hidden {
+        display: none !important;
+        opacity: 0;
+        transform: scale(0.95);
+    }
+
+    /* Doctor Card Styling - Equal Height */
+    .doctor-single-item {
+        background: white;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+        transition: all 0.3s ease;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .doctor-single-item:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+    }
+
+    /* Fixed Image Container */
+    .doctor-single-item .thumb {
+        position: relative;
+        overflow: hidden;
+        height: 280px;
+        flex-shrink: 0;
+    }
+
+    .doctor-single-item .thumb img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.5s ease;
+    }
+
+    .doctor-single-item:hover .thumb img {
+        transform: scale(1.05);
+    }
+
+    /* Fixed Overlay with Always Visible View Profile Button */
+    .doctor-single-item .overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(0, 123, 255, 0.85);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        opacity: 0;
+        visibility: hidden;
+        transition: all 0.3s ease;
+    }
+
+    .doctor-single-item:hover .overlay {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .overlay .btn-light {
+        background: white;
+        color: #007bff;
+        font-weight: 600;
+        padding: 10px 20px;
+        border-radius: 25px;
+        border: none;
+        transition: all 0.3s ease;
+    }
+
+    .overlay .btn-light:hover {
+        background: #f8f9fa;
+        transform: scale(1.05);
+    }
+
+    /* Info Section - Flexible Height */
+    .doctor-single-item .info {
+        padding: 25px;
+        text-align: center;
+        flex-grow: 1;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .doctor-single-item .dept {
+        display: inline-block;
+        padding: 5px 12px;
+        border-radius: 20px;
+        font-size: 12px;
+        font-weight: 600;
+        margin-bottom: 15px;
+        color: white;
+        align-self: center;
+    }
+
+    .doctor-single-item h4 {
+        font-size: 20px;
+        font-weight: 700;
+        margin-bottom: 10px;
+        color: #333;
+        flex-shrink: 0;
+    }
+
+    /* Dynamic Qualification Text Size */
+    .doctor-single-item .qualification {
+        color: #666;
+        margin-bottom: 15px;
+        line-height: 1.4;
+        flex-grow: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    /* Automatic font size adjustment for long text */
+    .qualification {
+        font-size: 14px;
+    }
+
+    .qualification.long-text {
+        font-size: 13px;
+    }
+
+    .qualification.very-long-text {
+        font-size: 12px;
+        line-height: 1.3;
+    }
+
+    .doctor-single-item .contact {
+        margin-top: auto;
+        padding-top: 15px;
+        border-top: 1px solid #eee;
+    }
+
+    .btn-simple {
+        display: inline-block;
+        color: #007bff;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 8px 15px;
+        border-radius: 5px;
+        transition: all 0.3s ease;
+    }
+
+    .btn-simple:hover {
+        color: #0056b3;
+        background-color: #f8f9fa;
+        text-decoration: none;
+    }
+
+    /* Badge colors */
+    .badge.bg-primary {
+        background-color: #007bff !important;
+    }
+
+    .badge.bg-success {
+        background-color: #28a745 !important;
+    }
+
+    .badge.bg-warning {
+        background-color: #ffc107 !important;
+        color: #212529;
+    }
+
+    .badge.bg-info {
+        background-color: #17a2b8 !important;
+    }
+
+    .badge.bg-secondary {
+        background-color: #6c757d !important;
+    }
+</style>
+
+<!-- Add this at the VERY END of your index.cshtml file, before the closing -->
+@section Scripts {
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // Get all grid items and filter buttons
+            const gridItems = document.querySelectorAll('.grid-item');
+            const filterButtons = document.querySelectorAll('.mix-item-menu button');
+            const departmentCards = document.querySelectorAll('.department-card');
+
+            // Function to filter doctors
+            function filterDoctors(filter) {
+                // Remove active class from all filter buttons
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                // Add active class to clicked button
+                const filterButton = document.querySelector(`.mix-item-menu button[data-filter="${filter}"]`);
+                if (filterButton) {
+                    filterButton.classList.add('active');
+                }
+
+                // Remove active class from all department cards
+                departmentCards.forEach(card => card.classList.remove('active'));
+                // Add active class to corresponding department card
+                const deptId = filter === '*' ? 'dept-all' : `dept-${filter.replace('.', '')}`;
+                const deptCard = document.getElementById(deptId);
+                if (deptCard) {
+                    deptCard.classList.add('active');
+                }
+
+                // Filter grid items
+                gridItems.forEach(item => {
+                    if (filter === '*' || item.classList.contains(filter.replace('.', ''))) {
+                        item.classList.remove('hidden');
+                        setTimeout(() => {
+                            item.style.opacity = '1';
+                            item.style.transform = 'scale(1)';
+                        }, 10);
+                    } else {
+                        item.style.opacity = '0';
+                        item.style.transform = 'scale(0.95)';
+                        setTimeout(() => {
+                            item.classList.add('hidden');
+                        }, 300);
+                    }
+                });
+
+                // Scroll to doctors section
+                document.querySelector('.doctor-list-area').scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+
+            // Add click event listeners to department cards
+            departmentCards.forEach(card => {
+                card.addEventListener('click', function () {
+                    const filter = this.getAttribute('data-filter');
+                    filterDoctors(filter);
+                });
+            });
+
+            // Add click event listeners to filter buttons
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function () {
+                    const filter = this.getAttribute('data-filter');
+                    filterDoctors(filter);
+                });
+            });
+
+            // Dynamic text adjustment for qualifications
+            function adjustTextSize() {
+                document.querySelectorAll('.qualification').forEach(qual => {
+                    const textLength = qual.textContent.length;
+                    qual.classList.remove('long-text', 'very-long-text');
+
+                    if (textLength > 60) {
+                        qual.classList.add('very-long-text');
+                    } else if (textLength > 40) {
+                        qual.classList.add('long-text');
+                    }
+                });
+            }
+
+            // Initialize
+            adjustTextSize();
+            window.addEventListener('resize', adjustTextSize);
+
+            // Initialize active state for All Doctors
+            document.getElementById('dept-all')?.classList.add('active');
+        });
+    </script>
+}

@@ -1,0 +1,172 @@
+﻿<div class="modern-sidebar">
+    <div id="sidebarMenu" class="sidebar-services-container">
+        </div>
+
+    <hr />
+
+    <div class="sidebar-appointment-action">
+        <a href="~/appointment" class="btn btn-primary btn-block">
+            <i class="far fa-edit"></i> Book an Appointment
+        </a>
+    </div>
+</div>
+
+<style>
+    /* Modern Sidebar Styling */
+    .modern-sidebar {
+        background: #fff;
+        border-radius: 8px;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        padding: 15px;
+    }
+
+    .sidebar-category {
+        margin-bottom: 5px;
+        border-bottom: 1px solid #f0f0f0;
+    }
+
+    .category-trigger {
+        width: 100%;
+        text-align: left;
+        background: none;
+        border: none;
+        padding: 12px 10px;
+        font-weight: 600;
+        color: #333;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        cursor: pointer;
+        transition: all 0.3s;
+    }
+
+    .category-trigger:hover {
+        background-color: #f8f9fa;
+        color: #007bff;
+    }
+
+    .category-trigger i {
+        font-size: 0.8em;
+        transition: transform 0.3s;
+    }
+
+    .category-trigger.active i {
+        transform: rotate(180deg);
+    }
+
+    .sidebar-submenu {
+        display: none;
+        list-style: none;
+        padding: 5px 0 10px 15px;
+        margin: 0;
+        background: #fafafa;
+    }
+
+    .sidebar-submenu li {
+        padding: 5px 0;
+    }
+
+    .sidebar-submenu a {
+        color: #666;
+        font-size: 14px;
+        text-decoration: none;
+        transition: color 0.2s;
+    }
+
+    .sidebar-submenu a:hover {
+        color: #007bff;
+    }
+
+    .sidebar-appointment-action {
+        padding: 20px 0;
+        text-align: center;
+    }
+</style>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        // Data structure matching _Layout.cshtml 
+        const sidebarServicesData = {
+            "pregnancyCare": {
+                title: "Pregnancy Care & Delivery", 
+                items: [
+                    { title: "Regular Prenatal checkups", link: "/pregnancy-care-delivery#prenatal-checkups" },
+                    { title: "High Risk Pregnancy Management", link: "/pregnancy-care-delivery#high-risk" },
+                    { title: "Safe Normal Delivery", link: "/pregnancy-care-delivery#safe-delivery" },
+                    { title: "Postnatal care", link: "/pregnancy-care-delivery#postnatal-care" } 
+                ]
+            },
+            "infertility": {
+                title: "Infertility/Fertility work up", 
+                items: [
+                    { title: "Pre Conception counselling", link: "/Infertility/pre-conception-counselling" },
+                    { title: "Fertility Workup", link: "/Infertility/fertility-workup" },
+                    { title: "IUI lab services", link: "/Infertility/intra-uterine-insemination-iui" }
+                ]
+            },
+            "laparoscopy": {
+                title: "Gynecologic Laparoscopy",
+                items: [
+                    { title: "Diagnostic Hysterolaproscopy", link: "/gynaelaparoscopy/diagnostic-laparoscopy-surgery" },
+                    { title: "Hysterectomy", link: "/gynaelaparoscopy/total-laparoscopic-hysterectomy" },
+                    { title: "Ovarian cyst", link: "/gynaelaparoscopy/ovarian-cyst" }
+                ]
+            },
+            "obstetricsUltrasound": {
+                title: "Obstetrics Ultrasound",
+                items: [
+                    { title: "Dating scan", link: "/obstetric-scanning/#dating" },
+                    { title: "Anomaly scan (TIFFA)", link: "/obstetric-scanning/#anomaly-scan" },
+                    { title: "Growth Scan", link: "/obstetric-scanning/#growth-scan" }
+                ]
+            },
+            "gynecology": {
+                title: "Gynecology",
+                items: [
+                    { title: "Menstrual Disorders", link: "/Gynecology#menstrual-disorders" },
+                    { title: "PCO/Endometriosis", link: "/Gynecology#pco" },
+                    { title: "Cancer Screening", link: "/Gynecology#screening" }
+                ]
+            }
+        };
+
+        const container = document.getElementById('sidebarMenu');
+
+        // Build the Sidebar UI
+        for (const [key, service] of Object.entries(sidebarServicesData)) {
+            const categoryDiv = document.createElement('div');
+            categoryDiv.className = 'sidebar-category';
+
+            const button = document.createElement('button');
+            button.className = 'category-trigger';
+            button.innerHTML = `${service.title} <i class="fas fa-chevron-down"></i>`;
+            
+            const submenu = document.createElement('ul');
+            submenu.className = 'sidebar-submenu';
+            
+            service.items.forEach(item => {
+                const li = document.createElement('li');
+                li.innerHTML = `<a href="${item.link}">${item.title}</a>`;
+                submenu.appendChild(li);
+            });
+
+            button.addEventListener('click', function() {
+                const isOpen = submenu.style.display === 'block';
+                
+                // Close all other submenus
+                document.querySelectorAll('.sidebar-submenu').forEach(el => el.style.display = 'none');
+                document.querySelectorAll('.category-trigger').forEach(el => el.classList.remove('active'));
+
+                // Toggle current
+                if (!isOpen) {
+                    submenu.style.display = 'block';
+                    button.classList.add('active');
+                }
+            });
+
+            categoryDiv.appendChild(button);
+            categoryDiv.appendChild(submenu);
+            container.appendChild(categoryDiv);
+        }
+    });
+</script>
